@@ -150,7 +150,7 @@ especially software architecture, which comes into its own with AI.
 #skillrow("Databases", "PostgreSQL, MySQL")
 #skillrow("Systems and Cloud", "Linux, Windows — Docker, Docker Compose — CI/CD (GitHub Actions)")
 #skillrow("Web", "HTTP, HTML, CSS, JavaScript, Node.js — REST, MVC")
-#skillrow("Methodologies", "Agile, SCRUM — remote teamwork, technical documentation, Git")
+#skillrow("Methodologies", "Agile, Scrum — remote teamwork, technical documentation, Git")
 #skillrow("Cybersecurity", "Risk management, DevSecOps (CI/CD), secure programming (Python), pentesting (Metasploit, Nmap, Scapy)")
 
 // =====================================================================
