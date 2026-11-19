@@ -160,7 +160,7 @@ especially software architecture, which comes into its own with AI.
 
 #timeline[
   #entry(
-    "Web Developer (work-study)", "Eureka", "Martigues, France", "Jun. 2025 — Oct. 2026",
+    "Web Developer (Java, Spring Boot)", "Eureka", "Martigues, France", "Jun. 2025 — Oct. 2026",
     desc: [Building responsive web applications, including #link("https://github.com/ebouchut/learn-dev")[learn-dev], a programming-learning platform.],
   )
   #entry(

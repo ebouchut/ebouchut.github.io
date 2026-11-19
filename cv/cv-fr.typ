@@ -161,7 +161,7 @@ son sens avec l'IA.
 
 #timeline[
   #entry(
-    "Développeur Web (alternance)", "Eureka", "Martigues, France", "Jui. 2025 — Oct. 2026",
+    "Développeur Web (Java, Spring Boot)", "Eureka", "Martigues, France", "Jui. 2025 — Oct. 2026",
     desc: [Développement d'applications web responsive, dont #link("https://github.com/ebouchut/learn-dev")[learn-dev], une plateforme d'apprentissage de la programmation.],
   )
   #entry(
