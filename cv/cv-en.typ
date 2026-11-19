@@ -160,36 +160,36 @@ especially software architecture, which comes into its own with AI.
 
 #timeline[
   #entry(
-    "Web Developer (Java, Spring Boot)", "Eureka", "Martigues, France", "Jun. 2025 — Oct. 2026",
+    "Web Developer (Java, Spring Boot)", "Eureka", "Martigues, France", "June 2025 — October 2026",
     desc: [Building responsive web applications, including #link("https://github.com/ebouchut/learn-dev")[learn-dev], a programming-learning platform.],
   )
   #entry(
-    "Open Source Contributor", "Loop and Trio", "Remote", "Since Jan. 2023",
+    "Open Source Contributor", "Loop and Trio", "Remote", "Since January 2023",
     desc: [Contributions to the open-source projects Loop and Trio: improving product documentation within a distributed 40-person team, configuring build tooling, and publishing the sites.],
   )
   #entry(
-    "Backend Ruby on Rails Developer", "HostnFly", "Paris (remote)", "Apr. 2022 – Oct. 2022",
+    "Backend Ruby on Rails Developer", "HostnFly", "Paris (remote)", "April 2022 – October 2022",
     desc: [Built the concierge back-office for listing apartments on Airbnb and BookingSync.],
   )
   #entry(
-    "Ruby on Rails and Java Developer", "LD Mobile / S4M", "Marseille", "Jan. 2014 – Nov. 2020",
+    "Ruby on Rails and Java Developer", "LD Mobile / S4M", "Marseille", "January 2014 – November 2020",
     desc: [Rails front-office with a REST API, technical knowledge base, and level-3 support.],
   )
   #entry(
-    "Web Developer", "Antidot", "Lambesc", "June 2010 – Dec. 2013",
+    "Web Developer", "Antidot", "Lambesc", "June 2010 – December 2013",
   )
 
   #v(0.7em)
   #sublabel("Earlier experience (1991 – 2009)")
   #v(0.5em)
 
-  #entry("Software Developer", "Miyowa", "Marseille", "Feb. 2008 – Aug. 2009")
-  #entry("Product Developer", "BMC Software", "Aix-en-Provence", "Apr. 2001 – Jan. 2008")
-  #entry("Developer and Webmaster", "Perform", "Aix-en-Provence", "Oct. 1997 – Mar. 2001")
-  #entry("C++ and Java Software Engineer", "AL'X", "Lyon", "Nov. 1994 – Sep. 1997")
-  #entry("MINITEL and Audiotel Software Engineer", "CLV Maintenance Systèmes", "Paris", "Apr. 1994 – Oct. 1994")
+  #entry("Software Developer", "Miyowa", "Marseille", "February 2008 – August 2009")
+  #entry("Product Developer", "BMC Software", "Aix-en-Provence", "April 2001 – January 2008")
+  #entry("Developer and Webmaster", "Perform", "Aix-en-Provence", "October 1997 – March 2001")
+  #entry("C++ and Java Software Engineer", "AL'X", "Lyon", "November 1994 – September 1997")
+  #entry("MINITEL and Audiotel Software Engineer", "CLV Maintenance Systèmes", "Paris", "April 1994 – October 1994")
   #entry(
-    "IT Trainer", "Axis Digital", "Boulogne-Billancourt", "Jan. 1991 – Mar. 1994",
+    "IT Trainer", "Axis Digital", "Boulogne-Billancourt", "January 1991 – March 1994",
     desc: [Courses: Shell, C, Unix system calls.],
   )
 ]
