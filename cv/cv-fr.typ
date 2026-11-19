@@ -161,15 +161,15 @@ son sens avec l'IA.
 
 #timeline[
   #entry(
-    "Développeur Web (alternance)", "Eureka", "Martigues, France", "Depuis juin 2025",
+    "Développeur Web (alternance)", "Eureka", "Martigues, France", "Jui. 2025 — Oct. 2026",
     desc: [Développement d'applications web responsive, dont #link("https://github.com/ebouchut/learn-dev")[learn-dev], une plateforme d'apprentissage de la programmation.],
   )
   #entry(
-    "Contributeur Open Source", "Loop et Trio", "Télétravail", "Depuis jan. 2023",
+    "Contributeur Open Source", "Loop et Trio", "Télétravail", "Depuis Jan. 2023",
     desc: [Contributions aux projets open source Loop et Trio : amélioration de la documentation produit au sein d'une équipe distribuée de 40 personnes, configuration des outils de build et publication des sites.],
   )
   #entry(
-    "Développeur Backend Ruby on Rails", "HostnFly", "Paris (télétravail)", "Avr. 2022 – Nov. 2022",
+    "Développeur Backend Ruby on Rails", "HostnFly", "Paris (télétravail)", "Avr. 2022 – Oct. 2022",
     desc: [Développement du back-office de conciergerie pour la mise en location d'appartements sur Airbnb et BookingSync.],
   )
   #entry(
@@ -187,7 +187,7 @@ son sens avec l'IA.
   #entry("Développeur Logiciel", "Miyowa", "Marseille", "Fév. 2008 – Août 2009")
   #entry("Product Developer", "BMC Software", "Aix-en-Provence", "Avr. 2001 – Jan. 2008")
   #entry("Développeur et Webmaster", "Perform", "Aix-en-Provence", "Oct. 1997 – Mars 2001")
-  #entry("Ingénieur Logiciel C++ et Java", "AL'X", "Lyon", "Nov. 1994 – Déc. 1997")
+  #entry("Ingénieur Logiciel C++ et Java", "AL'X", "Lyon", "Nov. 1994 – Sep. 1997")
   #entry("Ingénieur Logiciel MINITEL et Audiotel", "CLV Maintenance Systèmes", "Paris", "Avr. 1994 – Oct. 1994")
   #entry(
     "Formateur informatique", "Axis Digital", "Boulogne-Billancourt", "Jan. 1991 – Mars 1994",

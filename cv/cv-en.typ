@@ -160,7 +160,7 @@ especially software architecture, which comes into its own with AI.
 
 #timeline[
   #entry(
-    "Web Developer (work-study)", "Eureka", "Martigues, France", "Since June 2025",
+    "Web Developer (work-study)", "Eureka", "Martigues, France", "Jun. 2025 — Oct. 2026",
     desc: [Building responsive web applications, including #link("https://github.com/ebouchut/learn-dev")[learn-dev], a programming-learning platform.],
   )
   #entry(
@@ -168,7 +168,7 @@ especially software architecture, which comes into its own with AI.
     desc: [Contributions to the open-source projects Loop and Trio: improving product documentation within a distributed 40-person team, configuring build tooling, and publishing the sites.],
   )
   #entry(
-    "Backend Ruby on Rails Developer", "HostnFly", "Paris (remote)", "Apr. 2022 – Nov. 2022",
+    "Backend Ruby on Rails Developer", "HostnFly", "Paris (remote)", "Apr. 2022 – Oct. 2022",
     desc: [Built the concierge back-office for listing apartments on Airbnb and BookingSync.],
   )
   #entry(
@@ -186,7 +186,7 @@ especially software architecture, which comes into its own with AI.
   #entry("Software Developer", "Miyowa", "Marseille", "Feb. 2008 – Aug. 2009")
   #entry("Product Developer", "BMC Software", "Aix-en-Provence", "Apr. 2001 – Jan. 2008")
   #entry("Developer and Webmaster", "Perform", "Aix-en-Provence", "Oct. 1997 – Mar. 2001")
-  #entry("C++ and Java Software Engineer", "AL'X", "Lyon", "Nov. 1994 – Dec. 1997")
+  #entry("C++ and Java Software Engineer", "AL'X", "Lyon", "Nov. 1994 – Sep. 1997")
   #entry("MINITEL and Audiotel Software Engineer", "CLV Maintenance Systèmes", "Paris", "Apr. 1994 – Oct. 1994")
   #entry(
     "IT Trainer", "Axis Digital", "Boulogne-Billancourt", "Jan. 1991 – Mar. 1994",
