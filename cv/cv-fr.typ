@@ -122,7 +122,7 @@
   align(left)[
     #set text(size: 9pt, fill: muted)
     #link("mailto:EricBouchut@gmail.com")[EricBouchut\@gmail.com] \
-    #link("https://ericbouchut.com")[ericbouchut.com] \
+    #link("https://ericbouchut.com")[EricBouchut.com] \
     #link("https://linkedin.com/in/ebouchut")[linkedin.com/in/ebouchut]
   ],
 )
