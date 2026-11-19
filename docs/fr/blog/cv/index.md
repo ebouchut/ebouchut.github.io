@@ -364,7 +364,7 @@ timeline
         Mars – Mai 2010 : Formation Web Developer (Mach3) : Certification Web Developer
         Oct 2020 – Mai 2021 : Formation Développeur Blockchain (Alyra) : Certification Développeur Blockchain
     section Montée en compétences récente
-        Mars – Juin 2024 : Formation Développeur Cybersécurité (M2i) : Certification Python (TOSA) : Certification Anglais (EFSET)
+        Mars – Juin 2024 : Formation Développeur Cybersécurité (M2i) : Certification Python (TOSA) : Certification Anglais (EF SET)
         Juin 2025 – Oct 2026 : Formation Développeur Web et Web Mobile (La Plateforme) : Certification Développeur Web et Web Mobile RNCP-37674
 ```
 
@@ -474,7 +474,7 @@ timeline
 
 - **Développeur Web et Web Mobile**, titre professionnel RNCP-37674 (août 2026),
 - [**Python**](https://www.tosa.org/FR/Index?param=azRnM2xNUHBkQjJyelEyVmMzRWlrdVVWUVIyeDY2d3JYbVRIMHM0YWFxSGo3THRxMmtoMnl5OFV5TWhGcWl5dU1VcjBWU0R5a3VLZkpBM2wrWUxnWnc9PTo6p7f1rU0XpWZtu8CsGdXzCA) (*TOSA* juin 2024),
-- [**Anglais**](https://cert.efset.org/4ybGYX) (*EFSET* mars 2024),
+- [**Anglais**](https://cert.efset.org/4ybGYX) (*EF SET* mars 2024),
 - [**Développeur Blockchain**](https://certificate.bcdiploma.com/check/8AEFB8EA0140B750A45B5C30C13E2F320F2D746A07337296DAB5FF4D23789757ZmlaRlRBZHB6NTJtVEdObFQ1RUt4MEllUFJQRVRGYWxnZEx4Qjl6QmF1Y2Y0Wkll) (*Alyra* mai 2021),
 - **Web Developer** (*Mach3* mai 2010).
 

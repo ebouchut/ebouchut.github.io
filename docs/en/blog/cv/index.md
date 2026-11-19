@@ -364,7 +364,7 @@ timeline
         March – May 2010 : Web Developer programme (Mach3) : Web Developer certification
         Oct 2020 – May 2021 : Blockchain Developer programme (Alyra) : Blockchain Developer certification
     section Recent upskilling
-        March – June 2024 : Cybersecurity Developer programme (M2i) : Python certification (TOSA) : English certification (EFSET)
+        March – June 2024 : Cybersecurity Developer programme (M2i) : Python certification (TOSA) : English certification (EF SET)
         June 2025 – Oct 2026 : Web and Mobile Web Developer programme (La Plateforme) : Web and Mobile Web Developer certification RNCP-37674
 ```
 
@@ -474,7 +474,7 @@ timeline
 
 - **Web and Mobile Web Developer**, RNCP-37674 professional qualification (August 2026),
 - [**Python**](https://www.tosa.org/FR/Index?param=azRnM2xNUHBkQjJyelEyVmMzRWlrdVVWUVIyeDY2d3JYbVRIMHM0YWFxSGo3THRxMmtoMnl5OFV5TWhGcWl5dU1VcjBWU0R5a3VLZkpBM2wrWUxnWnc9PTo6p7f1rU0XpWZtu8CsGdXzCA) (*TOSA* June 2024),
-- [**English**](https://cert.efset.org/4ybGYX) (*EFSET* March 2024),
+- [**English**](https://cert.efset.org/4ybGYX) (*EF SET* March 2024),
 - [**Blockchain Developer**](https://certificate.bcdiploma.com/check/8AEFB8EA0140B750A45B5C30C13E2F320F2D746A07337296DAB5FF4D23789757ZmlaRlRBZHB6NTJtVEdObFQ1RUt4MEllUFJQRVRGYWxnZEx4Qjl6QmF1Y2Y0Wkll) (*Alyra* May 2021),
 - **Web Developer** (*Mach3* May 2010).
 
