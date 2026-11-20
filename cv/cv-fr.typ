@@ -173,7 +173,7 @@ son sens avec l'IA.
     desc: [Développement du back-office de conciergerie pour la mise en location d'appartements sur Airbnb et BookingSync.],
   )
   #entry(
-    "Développeur Ruby on Rails et Java", "LD Mobile / S4M", "Marseille", "Janvier 2014 – Novembre 2020",
+    "Développeur Ruby on Rails et Java", "LD Mobile / S4M / Locala", "Marseille", "Janvier 2014 – Novembre 2020",
     desc: [Front-office Rails avec API REST, base de connaissances technique, support de niveau 3.],
   )
   #entry(

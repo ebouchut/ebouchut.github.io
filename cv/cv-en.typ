@@ -172,7 +172,7 @@ especially software architecture, which comes into its own with AI.
     desc: [Built the concierge back-office for listing apartments on Airbnb and BookingSync.],
   )
   #entry(
-    "Ruby on Rails and Java Developer", "LD Mobile / S4M", "Marseille", "January 2014 – November 2020",
+    "Ruby on Rails and Java Developer", "LD Mobile / S4M / Locala", "Marseille", "January 2014 – November 2020",
     desc: [Rails front-office with a REST API, technical knowledge base, and level-3 support.],
   )
   #entry(
