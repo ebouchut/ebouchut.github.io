@@ -46,9 +46,15 @@
 
 // First line of an entry: role, company — place, with the dates on the right.
 #let entry-head(role, org, loc, dates) = grid(
-  columns: (1fr, 3.5cm),
+  // 4.8cm, not 3.5cm: the longest date in use, "January 2014 - November 2020",
+  // measures 4.54cm at 9pt. Below that it wraps onto a second line, which also
+  // doubles the head's height and drags the timeline node off the first line.
+  // English months are WIDER than the French ones (cv-fr.typ needs only
+  // 4.43cm), so the two files share the larger value, not the measured one.
+  // Measure a new date before adding it: `measure()` inside a `#context`.
+  columns: (1fr, 4.8cm),
   column-gutter: 10pt,
-  align: (left + bottom, left + bottom),
+  align: (left + horizon, left + horizon),
   [
     #text(weight: "bold")[#role], #text(fill: accent, weight: "regular")[#org]
     #if loc != none [ #text(fill: muted)[— #loc]]
@@ -160,7 +166,7 @@ especially software architecture, which comes into its own with AI.
 
 #timeline[
   #entry(
-    "Web Developer (Java, Spring Boot)", "Eureka", "Martigues, France", "June 2025 — October 2026",
+    "Web Developer (Java, Spring Boot)", "Eureka", "Martigues, France", "June 2025 – October 2026",
     desc: [Building responsive web applications, including #link("https://github.com/ebouchut/learn-dev")[learn-dev], a programming-learning platform.],
   )
   #entry(
@@ -180,18 +186,10 @@ especially software architecture, which comes into its own with AI.
   )
 
   #v(0.7em)
-  #sublabel("Earlier experience (1991 – 2009)")
-  #v(0.5em)
-
-  #entry("Software Developer", "Miyowa", "Marseille", "February 2008 – August 2009")
-  #entry("Product Developer", "BMC Software", "Aix-en-Provence", "April 2001 – January 2008")
-  #entry("Developer and Webmaster", "Perform", "Aix-en-Provence", "October 1997 – March 2001")
-  #entry("C++ and Java Software Engineer", "AL'X", "Lyon", "November 1994 – September 1997")
-  #entry("MINITEL and Audiotel Software Engineer", "CLV Maintenance Systèmes", "Paris", "April 1994 – October 1994")
-  #entry(
-    "IT Trainer", "Axis Digital", "Boulogne-Billancourt", "January 1991 – March 1994",
-    desc: [Courses: Shell, C, Unix system calls.],
+  #sublabel(
+    link("https://www.ericbouchut.com/en/blog/cv/#earlier-experience-1991-2009")[Earlier experience (1991 – 2009)...]
   )
+  
 ]
 
 // =====================================================================

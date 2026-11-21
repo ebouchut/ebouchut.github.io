@@ -46,9 +46,15 @@
 
 // First line of an entry: role, company — place, with the dates on the right.
 #let entry-head(role, org, loc, dates) = grid(
-  columns: (1fr, 3.5cm),
+  // 4.8cm, not 3.5cm: the longest date in use, "Janvier 2014 - Novembre 2020",
+  // measures 4.43cm at 9pt. Below that it wraps onto a second line, which also
+  // doubles the head's height and drags the timeline node off the first line.
+  // The English months in cv-en.typ are wider (4.54cm), so the two files share
+  // the larger value, not the measured one.
+  // Measure a new date before adding it: `measure()` inside a `#context`.
+  columns: (1fr, 4.8cm),
   column-gutter: 10pt,
-  align: (left + bottom, left + bottom),
+  align: (left + horizon, left + horizon),
   [
     #text(weight: "bold")[#role], #text(fill: accent, weight: "regular")[#org]
     #if loc != none [ #text(fill: muted)[— #loc]]
@@ -161,7 +167,7 @@ son sens avec l'IA.
 
 #timeline[
   #entry(
-    "Développeur Web (Java, Spring Boot)", "Eureka", "Martigues, France", "Juin 2025 — Octobre 2026",
+    "Développeur Web (Java, Spring Boot)", "Eureka", "Martigues, France", "Juin 2025 – Octobre 2026",
     desc: [Développement d'applications web responsive, dont #link("https://github.com/ebouchut/learn-dev")[learn-dev], une plateforme d'apprentissage de la programmation.],
   )
   #entry(
@@ -181,18 +187,10 @@ son sens avec l'IA.
   )
 
   #v(0.7em)
-  #sublabel("Expériences antérieures (1991 – 2009)")
-  #v(0.5em)
-
-  #entry("Développeur Logiciel", "Miyowa", "Marseille", "Février 2008 – Août 2009")
-  #entry("Product Developer", "BMC Software", "Aix-en-Provence", "Avril 2001 – Janvier 2008")
-  #entry("Développeur et Webmaster", "Perform", "Aix-en-Provence", "Octobre 1997 – Mars 2001")
-  #entry("Ingénieur Logiciel C++ et Java", "AL'X", "Lyon", "Novembre 1994 – Septembre 1997")
-  #entry("Ingénieur Logiciel MINITEL et Audiotel", "CLV Maintenance Systèmes", "Paris", "Avril 1994 – Octobre 1994")
-  #entry(
-    "Formateur informatique", "Axis Digital", "Boulogne-Billancourt", "Janvier 1991 – Mars 1994",
-    desc: [Cours : Shell, langage C, appels système Unix.],
+  #sublabel(
+    link("https://www.ericbouchut.com/fr/blog/cv/#experiences-anterieures-1991-2009")[Expériences antérieures (1991 – 2009)...]
   )
+  #v(0.5em)
 ]
 
 // =====================================================================
