@@ -13,7 +13,7 @@
 #let accent    = rgb("#9E5A42")   // warm terracotta (section titles, rules, timeline)
 #let ink       = rgb("#2E2A26")   // warm near-black (name, body)
 #let muted     = rgb("#6b655d")   // warm gray
-#let faint     = rgb("#8A5A44")   // muted terracotta for small sub-headings (WCAG AA on paper)
+#let faint     = rgb("#8A5A44")   // spare terracotta, WCAG AA on paper -- no current user
 #let rule-col  = rgb("#e4ddd2")   // hairline rules
 #let linkcol   = rgb("#176A8C")   // sapphire links
 #let name-fill = ink              // colour of the name in the header
