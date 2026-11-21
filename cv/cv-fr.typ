@@ -260,15 +260,15 @@ son sens avec l'IA.
   [
     #label-text("Certifications")
     #v(0.6em)
-    *Développeur Web et Web Mobile* \
-    #text(fill: muted, size: 9pt)[RNCP 37674 (Titre Professionnel de niveau 5) — 2026]
+    *Développeur Web et Web Mobile* (RNCP niveau 5), \
+    #text(fill: muted, size: 9pt)[Ministère du travail — 2026]
     #v(0.35em)
-    *TOSA Python 3* #text(fill: muted, size: 9pt)[— 2024]
+    *Tosa Python 3*, #text(fill: muted, size: 9pt)[Isograd — 2024]
     #v(0.35em)
-    *POEC Cybersécurité* #text(fill: muted, size: 9pt)[— formation certifiante, 2024]
+    *POEC Cybersécurité*, #text(fill: muted, size: 9pt)[M2i — 2024]
     #v(0.35em)
-    #link("https://certificate.bcdiploma.com/check/8AEFB8EA0140B750A45B5C30C13E2F320F2D746A07337296DAB5FF4D23789757ZmlaRlRBZHB6NTJtVEdObFQ1RUt4MEllUFJQRVRGYWxnZEx4Qjl6QmF1Y2Y0Wkll")[*Développeur Blockchain*] #text(fill: muted, size: 9pt)[— 2021]
+    #link("https://certificate.bcdiploma.com/check/8AEFB8EA0140B750A45B5C30C13E2F320F2D746A07337296DAB5FF4D23789757ZmlaRlRBZHB6NTJtVEdObFQ1RUt4MEllUFJQRVRGYWxnZEx4Qjl6QmF1Y2Y0Wkll")[*Développeur Blockchain*,] #text(fill: muted, size: 9pt)[Alyra — 2021]
     #v(0.35em)
-    *Développeur Web* #text(fill: muted, size: 9pt)[— 2010]
+    *Développeur Web*, #text(fill: muted, size: 9pt)[Mach3 — 2010]
   ],
 )

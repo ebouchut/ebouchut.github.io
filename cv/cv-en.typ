@@ -259,15 +259,15 @@ especially software architecture, which comes into its own with AI.
   [
     #label-text("Certifications")
     #v(0.6em)
-    *Web and Mobile Web Developer* \
-    #text(fill: muted, size: 9pt)[RNCP 37674 (Level-5 Professional Qualification) — 2026]
+    *Web and Mobile Web Developer*, \
+    #text(fill: muted, size: 9pt)[(RNCP Level-5) — Ministère du travail, 2026]
     #v(0.35em)
-    *TOSA Python 3* #text(fill: muted, size: 9pt)[— 2024]
+    *Tosa Python 3* #text(fill: muted, size: 9pt)[— Isograd, 2024]
     #v(0.35em)
-    *POEC Cybersecurity* #text(fill: muted, size: 9pt)[— certified training, 2024]
+    *POEC Cybersecurity* #text(fill: muted, size: 9pt)[— M2i, , 2024] 
     #v(0.35em)
-    #link("https://certificate.bcdiploma.com/check/8AEFB8EA0140B750A45B5C30C13E2F320F2D746A07337296DAB5FF4D23789757ZmlaRlRBZHB6NTJtVEdObFQ1RUt4MEllUFJQRVRGYWxnZEx4Qjl6QmF1Y2Y0Wkll")[*Blockchain Developer*] #text(fill: muted, size: 9pt)[— 2021]
+    #link("https://certificate.bcdiploma.com/check/8AEFB8EA0140B750A45B5C30C13E2F320F2D746A07337296DAB5FF4D23789757ZmlaRlRBZHB6NTJtVEdObFQ1RUt4MEllUFJQRVRGYWxnZEx4Qjl6QmF1Y2Y0Wkll")[*Blockchain Developer*] #text(fill: muted, size: 9pt)[— Alyra, 2021]
     #v(0.35em)
-    *Web Developer* #text(fill: muted, size: 9pt)[— 2010]
+    *Web Developer* #text(fill: muted, size: 9pt)[— Mach3, 2010]
   ],
 )
