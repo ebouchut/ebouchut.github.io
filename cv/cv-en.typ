@@ -86,9 +86,21 @@
   }
 }
 
+// The one recipe for a label: skill categories, experience sub-labels and the
+// contact block all use it, so the look is decided in a single place.
+//
+// `caps` is the one thing that varies. Upper-casing is decorative on an
+// ordinary word ("Programming"), but destructive on a name whose spelling
+// carries meaning: upper("LinkedIn") loses the internal capital, and
+// upper("E-mail") loses the correct form of the word. Those pass caps: false.
+#let label-text(txt, caps: true) = {
+  let shown = if caps { upper(txt) } else { txt }
+  text(fill: faint, weight: "bold", size: 8.5pt)[#shown]
+}
+
 // Sub-label inside the experience list (indented to clear the axis on the blog version).
 #let sublabel(txt) = pad(left: if TIMELINE { TL } else { 0pt })[
-  #text(fill: faint, weight: "bold", size: 8.5pt)[#upper(txt)]
+  #label-text(txt)
 ]
 
 // Wrapper that draws the continuous vertical axis behind the entries (blog only).
@@ -109,7 +121,7 @@
   columns: (4.6cm, 1fr),
   row-gutter: 0.35em,
   column-gutter: 8pt,
-  text(fill: faint, weight: "bold", size: 8.5pt)[#upper(cat)],
+  label-text(cat),
   text(fill: ink)[#val],
 )]
 
@@ -127,9 +139,20 @@
   ],
   align(left)[
     #set text(size: 9pt, fill: muted)
-    #link("mailto:EricBouchut@gmail.com")[EricBouchut\@gmail.com] \
-    #link("https://ericbouchut.com")[EricBouchut.com] \
-    #link("https://linkedin.com/in/ebouchut")[linkedin.com/in/ebouchut]
+    // A grid, not line breaks: it puts every value on the same left edge, so the
+    // three labels read as a column instead of three ragged prefixes.
+    #grid(
+      columns: (auto, auto),
+      row-gutter: 0.35em,
+      column-gutter: 8pt,
+      align: (left + horizon, left + horizon),
+      label-text("E-mail", caps: false),
+      link("mailto:EricBouchut@gmail.com")[EricBouchut\@gmail.com],
+      label-text("Blog", caps: false),
+      link("https://ericbouchut.com")[EricBouchut.com],
+      label-text("LinkedIn", caps: false),
+      link("https://linkedin.com/in/ebouchut")[linkedin.com/in/ebouchut],
+    )
   ],
 )
 
@@ -201,7 +224,7 @@ especially software architecture, which comes into its own with AI.
   columns: (1fr, 1fr),
   column-gutter: 20pt,
   [
-    #text(fill: faint, weight: "bold", size: 8.5pt)[#upper[Degrees]]
+    #label-text("Degrees")
     #v(0.6em)
     *University Diploma in Human-Machine Interfaces and Networks* \
     #text(fill: muted, size: 9pt)[Aix-Marseille University — 1990]
@@ -210,13 +233,13 @@ especially software architecture, which comes into its own with AI.
     #text(fill: muted, size: 9pt)[IUT Aix-en-Provence — 1989]
 
     #v(0.8em)
-    #text(fill: faint, weight: "bold", size: 8.5pt)[#upper[Languages]]
+    #label-text("Languages")
     #v(0.3em)
     *French* — native \
     *English* — #link("https://cert.efset.org/4ybGYX")[C1 #text(size: 9pt)[(EF SET, 2024)]]
   ],
   [
-    #text(fill: faint, weight: "bold", size: 8.5pt)[#upper[Certifications]]
+    #label-text("Certifications")
     #v(0.6em)
     *Web and Mobile Web Developer* \
     #text(fill: muted, size: 9pt)[RNCP 37674 (Level-5 Professional Qualification) — 2026]
