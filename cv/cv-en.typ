@@ -86,16 +86,34 @@
   }
 }
 
-// The one recipe for a label: skill categories, experience sub-labels and the
-// contact block all use it, so the look is decided in a single place.
+// The one recipe for a label: skill categories, experience sub-labels, the
+// contact block and the education headings all use it, so the look is
+// decided in a single place.
+//
+// Grey, not `faint`: faint (#8A5A44) and accent (#9E5A42) contrast with each
+// other at only 1.10, so a terracotta label and the terracotta section title
+// above it read as one tier. Moving labels to `muted` leaves terracotta to
+// structure alone. Contrast on paper is unchanged: 5.44, against faint's 5.46.
+//
+// Regular, not bold, and tracked: uppercase + bold + accent colour was three
+// emphasis signals on an element that is subordinate to the value beside it.
+// Every text token sits between 4.96 and 5.70 against this paper, and going
+// lighter would fail WCAG AA at 8.5pt, so hierarchy cannot come from
+// lightness here -- only from spacing and weight.
 //
 // `caps` is the one thing that varies. Upper-casing is decorative on an
 // ordinary word ("Programming"), but destructive on a name whose spelling
 // carries meaning: upper("LinkedIn") loses the internal capital, and
-// upper("E-mail") loses the correct form of the word. Those pass caps: false.
+// upper("E-mail") loses the correct form of the word. Those pass caps: false
+// and skip the tracking with it -- spacing mixed case looks stretched, not
+// set.
 #let label-text(txt, caps: true) = {
   let shown = if caps { upper(txt) } else { txt }
-  text(fill: faint, weight: "bold", size: 8.5pt)[#shown]
+  text(
+    fill: muted,
+    size: 8.5pt,
+    tracking: if caps { 0.08em } else { 0pt },
+  )[#shown]
 }
 
 // Sub-label inside the experience list (indented to clear the axis on the blog version).
