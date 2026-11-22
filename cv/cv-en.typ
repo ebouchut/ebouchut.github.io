@@ -127,11 +127,6 @@
   )[#shown]
 }
 
-// Sub-label inside the experience list (indented to clear the axis on the blog version).
-#let sublabel(txt) = pad(left: if TIMELINE { TL } else { 0pt })[
-  #label-text(txt)
-]
-
 // Wrapper that draws the continuous vertical axis behind the entries (blog only).
 #let timeline(body) = {
   if TIMELINE {
