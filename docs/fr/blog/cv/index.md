@@ -39,7 +39,7 @@ j'ai co-écrit et documenté un smart-contract pour la **Blockchain** Ethereum p
 
 En tant que **professeur d'informatique** pour Axis-Digital, 
 j'ai enseigné le langage C, les Appels Système **Unix** et le **Shell** 
-à des groupes de 15 personnes, ainsi que le cours "*Utilisation Unix avancée*" 
+à des groupes de 15 personnes, ainsi que le cours "*Utilisation - Unix avancé*" 
 que j'ai co-écrit.
 
 J'ai rédigé plusieurs articles sur **Git**, tels que [*Git Stash Internals*](../posts/2021-07-22-git-stash-internals.md) et 
@@ -334,10 +334,17 @@ Réalisation d'applications back-end MINITEL et Audiotel ainsi qu'un moteur de t
 > *Axis Digital* est un organisme de formation en informatique,
 > spécialisé dans les langages de programmation, le système Unix, X11 et TCP/IP.
 
+Transmettre mes connaissances et faire progresser chaque apprenant 
+ont été au coeur de cette expérience.
 
-- Enseignement des cours *Langage C*, *Utilisation Unix* et *Appels Système Unix*,
-- conception puis enseignement du cours *Utilisation – Unix avancé*,
-- maintenance et évolution d'un logiciel d'émulation MINITEL.
+Enseignement des cours "*Langage C*", "*Utilisation Unix*" 
+et "*Appels système Unix*", en adaptant les explications 
+au niveau de chaque groupe. 
+Co-conception puis animation du cours "*Utilisation - Unix avancé*", 
+une occasion de structurer un contenu pédagogique de A à Z.
+
+En parallèle, maintenance et évolution d’un logiciel d’émulation *MINITEL*, 
+de la correction d’anomalies à l’ajout de nouvelles fonctionnalités.
 
 **Compétences utilisées** :
 

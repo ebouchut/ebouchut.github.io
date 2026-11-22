@@ -334,10 +334,17 @@ Built MINITEL and Audiotel backend applications as well as a *natural language*
 > *Axis Digital* is an IT training organisation
 > specialising in programming languages, Unix, X11 and TCP/IP.
 
+Sharing my knowledge and helping each student grow 
+were at the heart of this experience.
 
-- Taught the *C Language*, *Unix Usage* and *Unix System Calls* courses,
-- designed then taught the *Advanced Unix Usage* course,
-- maintained and evolved MINITEL emulation software.
+I taught the courses “*C Programming*,” “*Unix for Users*” 
+and “*Unix System Calls*”, tailoring my explanations 
+to each group’s skill level. 
+Co-designed and then led the “*Advanced Unix for Users*” course, 
+which provided my first opportunity to structure the content of a course 
+from start to finish.
+
+At the same time, I maintained and developed a *MINITEL* emulation program, from fixing bugs to adding new features.
 
 **Skills used**:
 
