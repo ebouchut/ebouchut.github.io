@@ -143,6 +143,28 @@
   text(fill: ink)[#val],
 )]
 
+// Education and certifications: the title reads on the left, its issuing body
+// and year sit flush right, so every pair lines up in one column down the
+// section.
+//
+// The pair gets its own line because it cannot share the title's. At half
+// page width it takes 4.6cm of the 8cm available, which would squeeze a long
+// diploma name into four lines. `#h(1fr)` on the title's line is worse: the
+// spring is consumed on the line it sits on, so as soon as the line overflows
+// the pair is split and half of it strands on the next line, left-aligned.
+//
+// width: 100% matters: without it the block shrinks to its content, and
+// `align(right)` then right-aligns inside that narrow box rather than against
+// the column edge -- so the pairs line up with nothing.
+#let credential(title, source) = block(width: 100%, below: 0.62em)[
+  #grid(
+    columns: (1fr,),
+    row-gutter: 0.22em,
+    title,
+    align(right)[#text(fill: muted, size: 9pt)[#source]],
+  )
+]
+
 // =====================================================================
 //  HEADER
 // =====================================================================
@@ -244,30 +266,22 @@ especially software architecture, which comes into its own with AI.
   [
     #label-text("Degrees")
     #v(0.6em)
-    *University Diploma in Human-Machine Interfaces and Networks* \
-    #text(fill: muted, size: 9pt)[Aix-Marseille University — 1990]
-    #v(0.4em)
-    *Two-Year Diploma in Computer Science (DUT)* \
-    #text(fill: muted, size: 9pt)[IUT Aix-en-Provence — 1989]
+    #credential([*University Diploma in Human-Machine Interfaces and Networks*], [Aix-Marseille University — 1990])
+    #credential([*Two-Year Diploma in Computer Science (DUT)*], [IUT Aix-en-Provence — 1989])
 
     #v(0.8em)
     #label-text("Languages")
     #v(0.3em)
-    *French* — native \
-    *English* — #link("https://cert.efset.org/4ybGYX")[C1 #text(size: 9pt)[(EF SET, 2024)]]
+    #credential([*English* — #link("https://cert.efset.org/4ybGYX")[C1 (advanced)]], [EF SET — 2024])
+    *French* — native
   ],
   [
     #label-text("Certifications")
     #v(0.6em)
-    *Web and Mobile Web Developer*, \
-    #text(fill: muted, size: 9pt)[(RNCP Level-5) — Ministère du travail, 2026]
-    #v(0.35em)
-    *Tosa Python 3* #text(fill: muted, size: 9pt)[— Isograd, 2024]
-    #v(0.35em)
-    *POEC Cybersecurity* #text(fill: muted, size: 9pt)[— M2i, , 2024] 
-    #v(0.35em)
-    #link("https://certificate.bcdiploma.com/check/8AEFB8EA0140B750A45B5C30C13E2F320F2D746A07337296DAB5FF4D23789757ZmlaRlRBZHB6NTJtVEdObFQ1RUt4MEllUFJQRVRGYWxnZEx4Qjl6QmF1Y2Y0Wkll")[*Blockchain Developer*] #text(fill: muted, size: 9pt)[— Alyra, 2021]
-    #v(0.35em)
-    *Web Developer* #text(fill: muted, size: 9pt)[— Mach3, 2010]
+    #credential([*Web and Mobile Web Developer* (RNCP Level 5)], [Ministère du travail — 2026])
+    #credential([*Tosa Python 3*], [Isograd — 2024])
+    #credential([*POEC Cybersecurity*], [M2i — 2024])
+    #credential([#link("https://certificate.bcdiploma.com/check/8AEFB8EA0140B750A45B5C30C13E2F320F2D746A07337296DAB5FF4D23789757ZmlaRlRBZHB6NTJtVEdObFQ1RUt4MEllUFJQRVRGYWxnZEx4Qjl6QmF1Y2Y0Wkll")[*Blockchain Developer*]], [Alyra — 2021])
+    #credential([*Web Developer*], [Mach3 — 2010])
   ],
 )
