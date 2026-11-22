@@ -143,26 +143,44 @@
   text(fill: ink)[#val],
 )]
 
-// Education and certifications: the title reads on the left, its issuing body
-// and year sit flush right, so every pair lines up in one column down the
-// section.
+// Education and certifications: the issuing body and year sit flush right,
+// so the pairs form one column down each half of the section.
 //
-// The pair gets its own line because it cannot share the title's. At half
-// page width it takes 4.6cm of the 8cm available, which would squeeze a long
-// diploma name into four lines. `#h(1fr)` on the title's line is worse: the
-// spring is consumed on the line it sits on, so as soon as the line overflows
-// the pair is split and half of it strands on the next line, left-aligned.
+// The layout is decided per entry, at render time: `layout` gives the column
+// width, `measure` the natural width of the title and of the pair. When both
+// fit side by side the entry is one line; otherwise the pair drops to its own
+// line, still flush right, so the column survives either way.
 //
-// width: 100% matters: without it the block shrinks to its content, and
-// `align(right)` then right-aligns inside that narrow box rather than against
-// the column edge -- so the pairs line up with nothing.
-#let credential(title, source) = block(width: 100%, below: 0.62em)[
-  #grid(
-    columns: (1fr,),
-    row-gutter: 0.22em,
-    title,
-    align(right)[#text(fill: muted, size: 9pt)[#source]],
-  )
+// Why not `#h(1fr)` on the title's line instead: the spring is consumed on
+// the line it sits on, so as soon as that line overflows the pair is split
+// and half of it strands on the next one, left-aligned.
+//
+// width: 100% matters too -- without it the block shrinks to its content and
+// `align(right)` right-aligns inside that narrow box, so the pairs line up
+// with nothing.
+//
+// The two gaps are deliberately unequal: row-gutter holds one entry together,
+// `below` separates entries, so the second line reads as a separate fact
+// rather than as the title running on.
+#let credential(title, source) = block(width: 100%, below: 0.78em)[
+  #layout(size => {
+    let pair = text(fill: muted, size: 9pt)[#source]
+    if measure(title).width + 12pt + measure(pair).width <= size.width {
+      grid(
+        columns: (1fr, auto),
+        column-gutter: 12pt,
+        align: (left + bottom, right + bottom),
+        title, pair,
+      )
+    } else {
+      grid(
+        columns: (1fr,),
+        row-gutter: 0.42em,
+        title,
+        align(right)[#pair],
+      )
+    }
+  })
 ]
 
 // =====================================================================
