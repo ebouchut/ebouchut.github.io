@@ -204,7 +204,11 @@
   align(left)[
     #set text(size: 9pt, fill: muted)
     // A grid, not line breaks: it puts every value on the same left edge, so the
-    // three labels read as a column instead of three ragged prefixes.
+    // labels read as a column instead of ragged prefixes. The label column is
+    // `auto`, sized on the widest ("LinkedIn"), so adding a row shifts nothing.
+    //
+    // GitHub sits before LinkedIn on purpose: on a developer's CV the code
+    // comes before the network profile.
     #grid(
       columns: (auto, auto),
       row-gutter: 0.35em,
@@ -214,6 +218,8 @@
       link("mailto:EricBouchut@gmail.com")[EricBouchut\@gmail.com],
       label-text("Blog", caps: false),
       link("https://ericbouchut.com")[EricBouchut.com],
+      label-text("GitHub", caps: false),
+      link("https://github.com/ebouchut")[github.com/ebouchut],
       label-text("LinkedIn", caps: false),
       link("https://linkedin.com/in/ebouchut")[linkedin.com/in/ebouchut],
     )
