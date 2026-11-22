@@ -64,16 +64,27 @@
 
 // One entry. With TIMELINE, the node is vertically centred on the FIRST LINE
 // (the head row only); the description flows below, indented to match.
-#let entry(role, org, loc, dates, desc: none) = {
+//
+// `hollow: true` draws the node as a ring instead of a disc, for a period that
+// exists but is not detailed here. Filled = detailed, hollow = there is more
+// to see elsewhere; a reader takes that from the shape without being told.
+// The paper-coloured interior masks the axis running behind it, so the ring
+// reads as an open end rather than a bead threaded on the line.
+#let entry(role, org, loc, dates, desc: none, hollow: false) = {
   let head = entry-head(role, org, loc, dates)
   let desc-body = if desc != none { text(fill: muted, size: 9.5pt)[#desc] }
+  let node = if hollow {
+    circle(radius: 3pt, fill: page-fill, stroke: 1pt + accent)
+  } else {
+    circle(radius: 3pt, fill: accent, stroke: 0.9pt + page-fill)
+  }
   if TIMELINE {
     block(below: 1.15em)[
       #grid(
         columns: (TL, 1fr),
         column-gutter: 0pt,
         align: (center + horizon, left + horizon),
-        circle(radius: 3pt, fill: accent, stroke: 0.9pt + page-fill),
+        node,
         head,
       )
       #if desc != none { pad(left: TL, top: 0.1em)[#desc-body] }
@@ -266,12 +277,13 @@ son sens avec l'IA.
   #entry(
     "Développeur Web", "Antidot", "Lambesc", "Juin 2010 – Décembre 2013",
   )
-
-  #v(0.7em)
-  #sublabel(
-    link("https://www.ericbouchut.com/fr/blog/cv/#experiences-anterieures-1991-2009")[Expériences antérieures (1991 – 2009)...]
+  #entry(
+    "Expériences antérieures",
+    [#link("https://www.ericbouchut.com/fr/blog/cv/#experiences-anterieures-1991-2009")[détaillées sur la page CV du blog]],
+    none,
+    "1991 – 2009",
+    hollow: true,
   )
-  #v(0.5em)
 ]
 
 // =====================================================================
