@@ -280,6 +280,8 @@ son sens avec l'IA.
     hollow: true,
   )
 ]
+#v(0.3em)
+
 
 // =====================================================================
 //  FORMATION et CERTIFICATIONS

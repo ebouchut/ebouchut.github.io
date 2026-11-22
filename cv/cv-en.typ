@@ -279,6 +279,8 @@ especially software architecture, which comes into its own with AI.
     hollow: true,
   )
 ]
+#v(0.3em)
+
 
 // =====================================================================
 //  EDUCATION AND CERTIFICATIONS
