@@ -241,9 +241,9 @@ especially software architecture, which comes into its own with AI.
 
 #skillrow("Programming", "Java, Ruby, Python, Shell, SQL — Spring Boot, Ruby on Rails")
 #skillrow("Databases", "PostgreSQL, MySQL")
-#skillrow("Systems and Cloud", "Linux, Windows — Docker, Docker Compose — CI/CD (GitHub Actions)")
+#skillrow("Systems and Cloud", "Linux, Windows — Docker, Docker Compose — CI/CD (GitHub Actions), Git")
 #skillrow("Web", "HTTP, HTML, CSS, JavaScript, Node.js — REST, MVC")
-#skillrow("Methodologies", "Agile, Scrum — remote teamwork, technical documentation, Git")
+#skillrow("Methodologies", "Agile, Scrum, TDD, Design Patterns — remote teamwork, technical documentation")
 #skillrow("Cybersecurity", "Risk management, DevSecOps (CI/CD), secure programming (Python), pentesting (Metasploit, Nmap, Scapy)")
 
 // =====================================================================

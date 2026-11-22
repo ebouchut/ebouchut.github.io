@@ -242,9 +242,9 @@ son sens avec l'IA.
 
 #skillrow("Programmation", "Java, Ruby, Python, Shell, SQL — Spring Boot, Ruby on Rails")
 #skillrow("Bases de données", "PostgreSQL, MySQL")
-#skillrow("Système et Cloud", "Linux, Windows — Docker, Docker Compose — CI/CD (GitHub Actions)")
+#skillrow("Système et Cloud", "Linux, Windows — Docker, Docker Compose — CI/CD (GitHub Actions), Git")
 #skillrow("Web", "HTTP, HTML, CSS, JavaScript, Node.js — REST, MVC")
-#skillrow("Méthodologies", "Agile, Scrum — équipe virtuelle, documentation technique, Git")
+#skillrow("Méthodologies", "Agile, Scrum, TDD, Design Patterns — équipe virtuelle, documentation technique")
 #skillrow("Cybersécurité", "Gestion des risques, DevSecOps (CI/CD), programmation sécurisée (Python), pentest (Metasploit, Nmap, Scapy)")
 
 // =====================================================================
