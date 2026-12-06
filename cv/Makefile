@@ -50,7 +50,7 @@ STAMP   := --creation-timestamp 1792281600
 FR := $(OUTDIR)/CV-Bouchut-Eric-FR.pdf $(OUTDIR)/CV-Bouchut-Eric-FR-ATS.pdf
 EN := $(OUTDIR)/CV-Bouchut-Eric-EN.pdf $(OUTDIR)/CV-Bouchut-Eric-EN-ATS.pdf
 
-.PHONY: cv fr en check watch-fr watch-en clean
+.PHONY: cv fr en private check watch-fr watch-en clean
 .DEFAULT_GOAL := cv
 
 cv: fr en
@@ -73,6 +73,34 @@ $(OUTDIR)/CV-Bouchut-Eric-EN-ATS.pdf: cv-en.typ $(FONTS) | $(OUTDIR)
 $(OUTDIR):
 	mkdir -p $@
 
+# The phone number never reaches a published build. $(OUTDIR) is committed and
+# served from https://www.ericbouchut.com/cv/, so a number that lands there is
+# public permanently -- and because $(STAMP) makes an unchanged rebuild
+# byte-identical, a leaked number would look like any other rebuild in the diff.
+#
+# `private` is therefore the only recipe that passes --input phone, and it
+# writes to $(PRIVDIR), which .gitignore excludes. The value comes from the
+# environment, never from a file in the repository:
+#
+#     CV_PHONE="+33 6 12 34 56 78" make -C cv private
+#
+# No $(STAMP) here on purpose: these PDFs are not committed, so reproducibility
+# buys nothing, and a CV handed to someone should carry its real build date.
+PRIVDIR := private
+
+# No order-only prerequisite on $(PRIVDIR): the directory and this target share
+# the name `private`, so a rule for one would be a rule for the other and make
+# drops it as a circular dependency. mkdir in the recipe sidesteps that.
+private:
+	@test -n "$(CV_PHONE)" || { \
+	  echo 'CV_PHONE is empty -- CV_PHONE="+33 6 12 34 56 78" make -C cv private'; \
+	  exit 1; }
+	@mkdir -p $(PRIVDIR)
+	$(TYPST) --input phone="$(CV_PHONE)" cv-fr.typ $(PRIVDIR)/CV-Bouchut-Eric-FR.pdf
+	$(TYPST) --input phone="$(CV_PHONE)" --input timeline=false cv-fr.typ $(PRIVDIR)/CV-Bouchut-Eric-FR-ATS.pdf
+	$(TYPST) --input phone="$(CV_PHONE)" cv-en.typ $(PRIVDIR)/CV-Bouchut-Eric-EN.pdf
+	$(TYPST) --input phone="$(CV_PHONE)" --input timeline=false cv-en.typ $(PRIVDIR)/CV-Bouchut-Eric-EN-ATS.pdf
+
 # Deliberately has no prerequisite: it checks whatever is in $(OUTDIR), so CI
 # can build one language and check exactly that, and the command stays the
 # same in both places. Run a build first.
@@ -91,3 +119,4 @@ watch-en:
 
 clean:
 	rm -f $(FR) $(EN) preview-fr.pdf preview-en.pdf
+	rm -rf $(PRIVDIR)

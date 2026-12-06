@@ -9,6 +9,12 @@
 // Blog build (default): timeline on.  ATS build: typst compile --input timeline=false
 #let TIMELINE = sys.inputs.at("timeline", default: "true") != "false"
 
+// Optional, and absent from every published build. `make -C cv` never passes
+// it; only `make -C cv private` does, writing to the gitignored cv/private/.
+// Keeping the default at `none` means the row simply does not exist rather
+// than rendering empty, so the header is identical to today's when unset.
+#let PHONE = sys.inputs.at("phone", default: none)
+
 // ---- Design tokens --------------------------------------------------
 #let accent    = rgb("#9E5A42")   // warm terracotta (section titles, rules, timeline)
 #let ink       = rgb("#2E2A26")   // warm near-black (name, body)
@@ -214,6 +220,10 @@
       row-gutter: 0.35em,
       column-gutter: 8pt,
       align: (left + horizon, left + horizon),
+      ..if PHONE != none {
+        (label-text("Téléphone", caps: false),
+         link("tel:" + PHONE.replace(" ", ""))[#PHONE])
+      } else { () },
       label-text("E-mail", caps: false),
       link("mailto:EricBouchut@gmail.com")[EricBouchut\@gmail.com],
       label-text("Blog", caps: false),
