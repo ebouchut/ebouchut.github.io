@@ -202,7 +202,7 @@ j'ai également utilisé des outils et frameworks big-data tels que *Storm*, *Ca
 > une plateforme de diffusion de contenu pour les
 > aider à organiser et partager leurs connaissances.
 
-- Conception et réalisation d'une librairie de widgets qui s'intègrent dans une page Web
+- Conception et réalisation d'une bibliothèque de widgets qui s'intègrent dans une page Web
   pour interroger le moteur de recherche, filtrer et afficher les résultats.  
   Le produit phare d'Antidot, [Fluid Topics](http://fluidtopics.com),
   utilise à l'heure actuelle cette technologie.
