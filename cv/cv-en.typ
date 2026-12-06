@@ -289,6 +289,38 @@ especially software architecture, which comes into its own with AI.
 
 
 // =====================================================================
+//  SOFT SKILLS
+// =====================================================================
+// A horizontal band of pills, between the timeline and the credentials.
+//
+// Not the timeline's filled dot: that mark means "a position in time", and
+// reusing it here put six more dots 4pt from the timeline's own column, so
+// the eye read one continuous run of dots into the chronology.
+//
+// Grey and hairline-bordered on purpose -- the pills add a shape, not a
+// colour, so terracotta stays reserved for structure and these stay
+// subordinate. One row also extracts as one clean line for an ATS, where a
+// two-column grid interleaves its columns into false pairs.
+#section[Soft Skills]
+
+// Indented to TL so the pills start on the same left edge as the experience
+// entries above, which puts the two content columns in line. Conditional on
+// TIMELINE for the same reason `entry` is: the ATS build has no vertical rule
+// and no nodes, so an indent there would align with nothing.
+#pad(left: if TIMELINE { TL } else { 0pt })[
+  #for t in ("Rigorous", "Mentor", "Adaptable", "Curious", "Critical thinking", "System thinking") [
+    #box(
+      inset: (x: 7pt, y: 4pt),
+      outset: (y: 2pt),
+      stroke: 0.5pt + rule-col,
+      radius: 8pt,
+      fill: white.transparentize(40%),
+      text(size: 9pt, fill: muted)[#t],
+    )#h(4pt)
+  ]
+]
+
+// =====================================================================
 //  EDUCATION AND CERTIFICATIONS
 // =====================================================================
 #section[Education and Certifications]
