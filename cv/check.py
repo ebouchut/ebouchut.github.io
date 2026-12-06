@@ -15,10 +15,18 @@ so they are checked here instead of by eye.
 A third check guards the font bundle: if a build ever renders with a face
 that is not in `fonts/`, the PDF stops matching the reference design, which
 is precisely what bundling the fonts was meant to prevent.
+
+A fourth guards privacy. The PDFs under root/cv/ are committed and served
+from the site, so anything in them is public permanently; the phone number
+belongs only to `make -C cv private`, whose output is gitignored. Nothing
+stops the wrong build being copied into root/cv/ by hand, and the frozen
+creation timestamp means it would look like any other rebuild in the diff.
+This check is what makes that separation hold rather than merely intended.
 """
 
 from __future__ import annotations
 
+import re
 import sys
 from dataclasses import dataclass
 from pathlib import Path
@@ -48,6 +56,15 @@ PAGE_SIZE_TOLERANCE_PT = 1.0
 # cries wolf gets ignored, which is worse than not having it.
 MIN_TEXT_CHARACTERS = 1500
 
+# A run of at least nine digits, optionally preceded by a country code, whose
+# digits are joined only by a space, dot or hyphen. Nine is below the ten of a
+# French or international number and above anything the CV legitimately holds.
+#
+# Contiguity is what keeps it quiet: the dates read "Janvier 2014 - Novembre
+# 2020", whose en dash and words break the run, so no real build trips it.
+# Verified against all four published PDFs.
+PHONE_PATTERN = re.compile(r"(?:\+\d{1,3}[ .-]?)?\d(?:[ .-]?\d){8,}")
+
 
 @dataclass(frozen=True)
 class Pdf:
@@ -59,6 +76,7 @@ class Pdf:
     height_pt: float
     text: str
     fonts: frozenset[str]
+    uris: frozenset[str]
 
 
 def read(path: Path) -> Pdf:
@@ -66,7 +84,12 @@ def read(path: Path) -> Pdf:
     reader = PdfReader(path)
     box = reader.pages[0].mediabox
     fonts: set[str] = set()
+    uris: set[str] = set()
     for page in reader.pages:
+        for annotation in page.get("/Annots") or []:
+            action = annotation.get_object().get("/A") or {}
+            if "/URI" in action:
+                uris.add(str(action["/URI"]))
         resources = page.get("/Resources") or {}
         for font in (resources.get("/Font") or {}).values():
             base = font.get_object().get("/BaseFont")
@@ -80,6 +103,7 @@ def read(path: Path) -> Pdf:
         height_pt=float(box.height),
         text=reader.pages[0].extract_text(),
         fonts=frozenset(fonts),
+        uris=frozenset(uris),
     )
 
 
@@ -123,6 +147,22 @@ def problems(pdf: Pdf) -> list[str]:
         found.append(
             f"only {len(pdf.text)} characters of text, expected at least "
             f"{MIN_TEXT_CHARACTERS} -- the page may have rendered partially"
+        )
+
+    # Checked on the text an ATS would read *and* on the link targets: a
+    # `tel:` annotation whose visible label is something else would otherwise
+    # pass unseen.
+    digits = PHONE_PATTERN.search(pdf.text)
+    if digits:
+        found.append(
+            f"carries what looks like a phone number ({digits.group()!r}) -- "
+            "published PDFs must not; use `make -C cv private`"
+        )
+    telephone = sorted(u for u in pdf.uris if u.lower().startswith("tel:"))
+    if telephone:
+        found.append(
+            f"links to {', '.join(telephone)} -- published PDFs must not; "
+            "use `make -C cv private`"
         )
 
     return found
