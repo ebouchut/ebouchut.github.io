@@ -265,7 +265,7 @@ son sens avec l'IA.
   )
   #entry(
     "Contributeur Open Source", "Loop et Trio", "Télétravail", "Depuis Janvier 2023",
-    desc: [Contributions aux projets open source Loop et Trio : amélioration de la documentation produit au sein d'une équipe distribuée de 40 personnes, configuration des outils de build et publication des sites.],
+    desc: [Contributions aux projets open source #link("https://loopdocs.org")[Loop] et #link("https://triodocs.org/")[Trio] : amélioration de la documentation produit au sein d'une équipe distribuée de 40 personnes, configuration des outils de build et publication des sites.],
   )
   #entry(
     "Développeur Backend Ruby on Rails", "HostnFly", "Paris (télétravail)", "Avril 2022 – Octobre 2022",

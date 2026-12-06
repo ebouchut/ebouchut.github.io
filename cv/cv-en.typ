@@ -264,7 +264,7 @@ especially software architecture, which comes into its own with AI.
   )
   #entry(
     "Open Source Contributor", "Loop and Trio", "Remote", "Since January 2023",
-    desc: [Contributions to the open-source projects Loop and Trio: improving product documentation within a distributed 40-person team, configuring build tooling, and publishing the sites.],
+    desc: [Contributions to the open-source projects #link("https://loopdocs.org")[Loop] and #link("https://triodocs.org/")[Trio]: improving product documentation within a distributed 40-person team, configuring build tooling, and publishing the sites.],
   )
   #entry(
     "Backend Ruby on Rails Developer", "HostnFly", "Paris (remote)", "April 2022 – October 2022",
