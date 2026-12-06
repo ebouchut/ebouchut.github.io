@@ -113,31 +113,6 @@ avec une IA qui optimise le prix de la location et sa durée.
 **Compétences utilisées** : Ruby on Rails.
 
 
-### Développeur Solidity — Bet-no-loss
-
-- **Entreprise** : [Alyra](https://www.alyra.fr/) (Paris :globe_with_meridians:{ title="Télétravail" })
-- **Dates** : <time datetime="2021-01">Janvier 2021</time> - 
-      <time datetime="2021-06">Juin 2021</time>
-
-> Contribution au projet open-source **[Bet-no-loss](https://github.com/bet-no-loss/bet-no-loss#readme)** constitué de 5 personnes.  
-> Création d'une application distribuée sur la Blockchain Ethereum pour parier 
-> sur un évènement sportif sans perdre sa mise.
-> Ce projet a été réalisé dans le cadre de la formation *Développeur Blockchain*  chez Alyra.
-
-
-- développement du backend en Solidity,
-- documentation du projet,
-- configuration du build et de la CI/CD avec des GitHub Workflows et **Heroku**
-
-**Compétences utilisées** :
-
-<div style="column-count: 2; column-gap: 1em;" markdown>
-- Solidity,
-- Smart Contracts Ethereum, 
-- GitHub Workflows, 
-- Heroku.
-</div>
-
 ### Développeur Ruby on Rails et Java — Locala
 
 - **Entreprise** : [Locala](https://asklocala.com/fr) (Marseille)
@@ -425,7 +400,24 @@ timeline
 
 > Développement d'applications distribuées sur la Blockchain Ethereum.
 
-**Compétences** : Blockchain Ethereum, Smart Contracts.
+Projet de fin de formation : **[Bet-no-loss](https://github.com/bet-no-loss/bet-no-loss#readme)**,
+une application distribuée sur la Blockchain Ethereum pour parier sur un
+évènement sportif sans perdre sa mise, réalisée en équipe de 5 personnes de
+<time datetime="2021-01">janvier</time> à <time datetime="2021-06">juin 2021</time>.
+Ma contribution :
+
+- développement du backend en Solidity,
+- documentation du projet,
+- configuration du build et de la CI/CD avec des GitHub Workflows et **Heroku**
+
+**Compétences** :
+
+<div style="column-count: 2; column-gap: 1em;" markdown>
+- Blockchain Ethereum,
+- Smart Contracts en Solidity,
+- GitHub Workflows,
+- Heroku.
+</div>
 
 
 ### Formation Web Developer

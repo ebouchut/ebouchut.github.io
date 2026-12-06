@@ -113,31 +113,6 @@ with an AI optimising rental price and duration.
 **Skills used** : Ruby on Rails.
 
 
-### Solidity Developer — Bet-no-loss
-
-- **Company** : [Alyra](https://www.alyra.fr/) (Paris :globe_with_meridians:{ title="Remote" })
-- **Dates** : <time datetime="2021-01">January 2021</time> -
-      <time datetime="2021-06">June 2021</time>
-
-> Contribution to the open-source project **[Bet-no-loss](https://github.com/bet-no-loss/bet-no-loss#readme)**, a team of 5.
-> Creation of a distributed application on the Ethereum blockchain for betting
-> on a sports event without losing your stake.
-> This project was carried out as part of the *Blockchain Developer* programme at Alyra.
-
-
-- backend development in Solidity,
-- project documentation,
-- build and CI/CD configuration with GitHub Workflows and **Heroku**
-
-**Skills used**:
-
-<div style="column-count: 2; column-gap: 1em;" markdown>
-- Solidity,
-- Ethereum smart contracts,
-- GitHub Workflows,
-- Heroku.
-</div>
-
 ### Ruby on Rails and Java Developer — Locala
 
 - **Company** : [Locala](https://asklocala.com/fr) (Marseille)
@@ -425,7 +400,24 @@ timeline
 
 > Development of distributed applications on the Ethereum blockchain.
 
-**Skills** : Ethereum blockchain, smart contracts.
+Final project: **[Bet-no-loss](https://github.com/bet-no-loss/bet-no-loss#readme)**,
+a distributed application on the Ethereum blockchain for betting on a sports
+event without losing your stake, built by a team of 5 from
+<time datetime="2021-01">January</time> to <time datetime="2021-06">June 2021</time>.
+My contribution:
+
+- backend development in Solidity,
+- project documentation,
+- build and CI/CD configuration with GitHub Workflows and **Heroku**
+
+**Skills** :
+
+<div style="column-count: 2; column-gap: 1em;" markdown>
+- Ethereum blockchain,
+- smart contracts in Solidity,
+- GitHub Workflows,
+- Heroku.
+</div>
 
 
 ### Web Developer programme
