@@ -11,3 +11,6 @@
 # Typst live previews from `make -C cv watch-fr`.
 # The published PDFs are committed under root/cv/.
 /cv/preview-*.pdf
+
+# Builds that carry the phone number (make -C cv private); never published.
+cv/private/

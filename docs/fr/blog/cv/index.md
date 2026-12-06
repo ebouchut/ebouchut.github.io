@@ -39,7 +39,7 @@ j'ai co-écrit et documenté un smart-contract pour la **Blockchain** Ethereum p
 
 En tant que **professeur d'informatique** pour Axis-Digital, 
 j'ai enseigné le langage C, les Appels Système **Unix** et le **Shell** 
-à des groupes de 15 personnes, ainsi que le cours "*Utilisation Unix avancée*" 
+à des groupes de 15 personnes, ainsi que le cours "*Utilisation - Unix avancé*" 
 que j'ai co-écrit.
 
 J'ai rédigé plusieurs articles sur **Git**, tels que [*Git Stash Internals*](../posts/2021-07-22-git-stash-internals.md) et 
@@ -113,31 +113,6 @@ avec une IA qui optimise le prix de la location et sa durée.
 **Compétences utilisées** : Ruby on Rails.
 
 
-### Développeur Solidity — Bet-no-loss
-
-- **Entreprise** : [Alyra](https://www.alyra.fr/) (Paris :globe_with_meridians:{ title="Télétravail" })
-- **Dates** : <time datetime="2021-01">Janvier 2021</time> - 
-      <time datetime="2021-06">Juin 2021</time>
-
-> Contribution au projet open-source **[Bet-no-loss](https://github.com/bet-no-loss/bet-no-loss#readme)** constitué de 5 personnes.  
-> Création d'une application distribuée sur la Blockchain Ethereum pour parier 
-> sur un évènement sportif sans perdre sa mise.
-> Ce projet a été réalisé dans le cadre de la formation *Développeur Blockchain*  chez Alyra.
-
-
-- développement du backend en Solidity,
-- documentation du projet,
-- configuration du build et de la CI/CD avec des GitHub Workflows et **Heroku**
-
-**Compétences utilisées** :
-
-<div style="column-count: 2; column-gap: 1em;" markdown>
-- Solidity,
-- Smart Contracts Ethereum, 
-- GitHub Workflows, 
-- Heroku.
-</div>
-
 ### Développeur Ruby on Rails et Java — Locala
 
 - **Entreprise** : [Locala](https://asklocala.com/fr) (Marseille)
@@ -202,7 +177,7 @@ j'ai également utilisé des outils et frameworks big-data tels que *Storm*, *Ca
 > une plateforme de diffusion de contenu pour les
 > aider à organiser et partager leurs connaissances.
 
-- Conception et réalisation d'une librairie de widgets qui s'intègrent dans une page Web
+- Conception et réalisation d'une bibliothèque de widgets qui s'intègrent dans une page Web
   pour interroger le moteur de recherche, filtrer et afficher les résultats.  
   Le produit phare d'Antidot, [Fluid Topics](http://fluidtopics.com),
   utilise à l'heure actuelle cette technologie.
@@ -334,10 +309,17 @@ Réalisation d'applications back-end MINITEL et Audiotel ainsi qu'un moteur de t
 > *Axis Digital* est un organisme de formation en informatique,
 > spécialisé dans les langages de programmation, le système Unix, X11 et TCP/IP.
 
+Transmettre mes connaissances et faire progresser chaque apprenant 
+ont été au coeur de cette expérience.
 
-- Enseignement des cours *Langage C*, *Utilisation Unix* et *Appels Système Unix*,
-- conception puis enseignement du cours *Utilisation – Unix avancé*,
-- maintenance et évolution d'un logiciel d'émulation MINITEL.
+Enseignement des cours "*Langage C*", "*Utilisation Unix*" 
+et "*Appels système Unix*", en adaptant les explications 
+au niveau de chaque groupe. 
+Co-conception puis animation du cours "*Utilisation - Unix avancé*", 
+une occasion de structurer un contenu pédagogique de A à Z.
+
+En parallèle, maintenance et évolution d’un logiciel d’émulation *MINITEL*, 
+de la correction d’anomalies à l’ajout de nouvelles fonctionnalités.
 
 **Compétences utilisées** :
 
@@ -364,7 +346,7 @@ timeline
         Mars – Mai 2010 : Formation Web Developer (Mach3) : Certification Web Developer
         Oct 2020 – Mai 2021 : Formation Développeur Blockchain (Alyra) : Certification Développeur Blockchain
     section Montée en compétences récente
-        Mars – Juin 2024 : Formation Développeur Cybersécurité (M2i) : Certification Python (TOSA) : Certification Anglais (EFSET)
+        Mars – Juin 2024 : Formation Développeur Cybersécurité (M2i) : Certification Python (TOSA) : Certification Anglais (EF SET)
         Juin 2025 – Oct 2026 : Formation Développeur Web et Web Mobile (La Plateforme) : Certification Développeur Web et Web Mobile RNCP-37674
 ```
 
@@ -418,7 +400,24 @@ timeline
 
 > Développement d'applications distribuées sur la Blockchain Ethereum.
 
-**Compétences** : Blockchain Ethereum, Smart Contracts.
+Projet de fin de formation : **[Bet-no-loss](https://github.com/bet-no-loss/bet-no-loss#readme)**,
+une application distribuée sur la Blockchain Ethereum pour parier sur un
+évènement sportif sans perdre sa mise, réalisée en équipe de 5 personnes de
+<time datetime="2021-01">janvier</time> à <time datetime="2021-06">juin 2021</time>.
+Ma contribution :
+
+- développement du backend en Solidity,
+- documentation du projet,
+- configuration du build et de la CI/CD avec des GitHub Workflows et **Heroku**
+
+**Compétences** :
+
+<div style="column-count: 2; column-gap: 1em;" markdown>
+- Blockchain Ethereum,
+- Smart Contracts en Solidity,
+- GitHub Workflows,
+- Heroku.
+</div>
 
 
 ### Formation Web Developer
@@ -474,7 +473,7 @@ timeline
 
 - **Développeur Web et Web Mobile**, titre professionnel RNCP-37674 (août 2026),
 - [**Python**](https://www.tosa.org/FR/Index?param=azRnM2xNUHBkQjJyelEyVmMzRWlrdVVWUVIyeDY2d3JYbVRIMHM0YWFxSGo3THRxMmtoMnl5OFV5TWhGcWl5dU1VcjBWU0R5a3VLZkpBM2wrWUxnWnc9PTo6p7f1rU0XpWZtu8CsGdXzCA) (*TOSA* juin 2024),
-- [**Anglais**](https://cert.efset.org/4ybGYX) (*EFSET* mars 2024),
+- [**Anglais**](https://cert.efset.org/4ybGYX) (*EF SET* mars 2024),
 - [**Développeur Blockchain**](https://certificate.bcdiploma.com/check/8AEFB8EA0140B750A45B5C30C13E2F320F2D746A07337296DAB5FF4D23789757ZmlaRlRBZHB6NTJtVEdObFQ1RUt4MEllUFJQRVRGYWxnZEx4Qjl6QmF1Y2Y0Wkll) (*Alyra* mai 2021),
 - **Web Developer** (*Mach3* mai 2010).
 

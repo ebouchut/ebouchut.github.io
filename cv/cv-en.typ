@@ -9,11 +9,17 @@
 // Blog build (default): timeline on.  ATS build: typst compile --input timeline=false
 #let TIMELINE = sys.inputs.at("timeline", default: "true") != "false"
 
+// Optional, and absent from every published build. `make -C cv` never passes
+// it; only `make -C cv private` does, writing to the gitignored cv/private/.
+// Keeping the default at `none` means the row simply does not exist rather
+// than rendering empty, so the header is identical to today's when unset.
+#let PHONE = sys.inputs.at("phone", default: none)
+
 // ---- Design tokens --------------------------------------------------
 #let accent    = rgb("#9E5A42")   // warm terracotta (section titles, rules, timeline)
 #let ink       = rgb("#2E2A26")   // warm near-black (name, body)
 #let muted     = rgb("#6b655d")   // warm gray
-#let faint     = rgb("#8A5A44")   // muted terracotta for small sub-headings (WCAG AA on paper)
+#let faint     = rgb("#8A5A44")   // spare terracotta, WCAG AA on paper -- no current user
 #let rule-col  = rgb("#e4ddd2")   // hairline rules
 #let linkcol   = rgb("#176A8C")   // sapphire links
 #let name-fill = ink              // colour of the name in the header
@@ -46,9 +52,15 @@
 
 // First line of an entry: role, company — place, with the dates on the right.
 #let entry-head(role, org, loc, dates) = grid(
-  columns: (1fr, 3.5cm),
+  // 4.8cm, not 3.5cm: the longest date in use, "January 2014 - November 2020",
+  // measures 4.54cm at 9pt. Below that it wraps onto a second line, which also
+  // doubles the head's height and drags the timeline node off the first line.
+  // English months are WIDER than the French ones (cv-fr.typ needs only
+  // 4.43cm), so the two files share the larger value, not the measured one.
+  // Measure a new date before adding it: `measure()` inside a `#context`.
+  columns: (1fr, 4.8cm),
   column-gutter: 10pt,
-  align: (left + bottom, left + bottom),
+  align: (left + horizon, left + horizon),
   [
     #text(weight: "bold")[#role], #text(fill: accent, weight: "regular")[#org]
     #if loc != none [ #text(fill: muted)[— #loc]]
@@ -58,16 +70,27 @@
 
 // One entry. With TIMELINE, the node is vertically centred on the FIRST LINE
 // (the head row only); the description flows below, indented to match.
-#let entry(role, org, loc, dates, desc: none) = {
+//
+// `hollow: true` draws the node as a ring instead of a disc, for a period that
+// exists but is not detailed here. Filled = detailed, hollow = there is more
+// to see elsewhere; a reader takes that from the shape without being told.
+// The paper-coloured interior masks the axis running behind it, so the ring
+// reads as an open end rather than a bead threaded on the line.
+#let entry(role, org, loc, dates, desc: none, hollow: false) = {
   let head = entry-head(role, org, loc, dates)
   let desc-body = if desc != none { text(fill: muted, size: 9.5pt)[#desc] }
+  let node = if hollow {
+    circle(radius: 3pt, fill: page-fill, stroke: 1pt + accent)
+  } else {
+    circle(radius: 3pt, fill: accent, stroke: 0.9pt + page-fill)
+  }
   if TIMELINE {
     block(below: 1.15em)[
       #grid(
         columns: (TL, 1fr),
         column-gutter: 0pt,
         align: (center + horizon, left + horizon),
-        circle(radius: 3pt, fill: accent, stroke: 0.9pt + page-fill),
+        node,
         head,
       )
       #if desc != none { pad(left: TL, top: 0.1em)[#desc-body] }
@@ -80,10 +103,35 @@
   }
 }
 
-// Sub-label inside the experience list (indented to clear the axis on the blog version).
-#let sublabel(txt) = pad(left: if TIMELINE { TL } else { 0pt })[
-  #text(fill: faint, weight: "bold", size: 8.5pt)[#upper(txt)]
-]
+// The one recipe for a label: skill categories, experience sub-labels, the
+// contact block and the education headings all use it, so the look is
+// decided in a single place.
+//
+// Grey, not `faint`: faint (#8A5A44) and accent (#9E5A42) contrast with each
+// other at only 1.10, so a terracotta label and the terracotta section title
+// above it read as one tier. Moving labels to `muted` leaves terracotta to
+// structure alone. Contrast on paper is unchanged: 5.44, against faint's 5.46.
+//
+// Regular, not bold, and tracked: uppercase + bold + accent colour was three
+// emphasis signals on an element that is subordinate to the value beside it.
+// Every text token sits between 4.96 and 5.70 against this paper, and going
+// lighter would fail WCAG AA at 8.5pt, so hierarchy cannot come from
+// lightness here -- only from spacing and weight.
+//
+// `caps` is the one thing that varies. Upper-casing is decorative on an
+// ordinary word ("Programming"), but destructive on a name whose spelling
+// carries meaning: upper("LinkedIn") loses the internal capital, and
+// upper("E-mail") loses the correct form of the word. Those pass caps: false
+// and skip the tracking with it -- spacing mixed case looks stretched, not
+// set.
+#let label-text(txt, caps: true) = {
+  let shown = if caps { upper(txt) } else { txt }
+  text(
+    fill: muted,
+    size: 8.5pt,
+    tracking: if caps { 0.08em } else { 0pt },
+  )[#shown]
+}
 
 // Wrapper that draws the continuous vertical axis behind the entries (blog only).
 #let timeline(body) = {
@@ -103,9 +151,49 @@
   columns: (4.6cm, 1fr),
   row-gutter: 0.35em,
   column-gutter: 8pt,
-  text(fill: faint, weight: "bold", size: 8.5pt)[#upper(cat)],
+  label-text(cat),
   text(fill: ink)[#val],
 )]
+
+// Education and certifications: the issuing body and year sit flush right,
+// so the pairs form one column down each half of the section.
+//
+// The layout is decided per entry, at render time: `layout` gives the column
+// width, `measure` the natural width of the title and of the pair. When both
+// fit side by side the entry is one line; otherwise the pair drops to its own
+// line, still flush right, so the column survives either way.
+//
+// Why not `#h(1fr)` on the title's line instead: the spring is consumed on
+// the line it sits on, so as soon as that line overflows the pair is split
+// and half of it strands on the next one, left-aligned.
+//
+// width: 100% matters too -- without it the block shrinks to its content and
+// `align(right)` right-aligns inside that narrow box, so the pairs line up
+// with nothing.
+//
+// The two gaps are deliberately unequal: row-gutter holds one entry together,
+// `below` separates entries, so the second line reads as a separate fact
+// rather than as the title running on.
+#let credential(title, source) = block(width: 100%, below: 0.78em)[
+  #layout(size => {
+    let pair = text(fill: muted, size: 9pt)[#source]
+    if measure(title).width + 12pt + measure(pair).width <= size.width {
+      grid(
+        columns: (1fr, auto),
+        column-gutter: 12pt,
+        align: (left + bottom, right + bottom),
+        title, pair,
+      )
+    } else {
+      grid(
+        columns: (1fr,),
+        row-gutter: 0.42em,
+        title,
+        align(right)[#pair],
+      )
+    }
+  })
+]
 
 // =====================================================================
 //  HEADER
@@ -121,9 +209,30 @@
   ],
   align(left)[
     #set text(size: 9pt, fill: muted)
-    #link("mailto:EricBouchut@gmail.com")[EricBouchut\@gmail.com] \
-    #link("https://ericbouchut.com")[ericbouchut.com] \
-    #link("https://linkedin.com/in/ebouchut")[linkedin.com/in/ebouchut]
+    // A grid, not line breaks: it puts every value on the same left edge, so the
+    // labels read as a column instead of ragged prefixes. The label column is
+    // `auto`, sized on the widest ("LinkedIn"), so adding a row shifts nothing.
+    //
+    // GitHub sits before LinkedIn on purpose: on a developer's CV the code
+    // comes before the network profile.
+    #grid(
+      columns: (auto, auto),
+      row-gutter: 0.35em,
+      column-gutter: 8pt,
+      align: (left + horizon, left + horizon),
+      ..if PHONE != none {
+        (label-text("Phone", caps: false),
+         link("tel:" + PHONE.replace(" ", ""))[#PHONE])
+      } else { () },
+      label-text("E-mail", caps: false),
+      link("mailto:EricBouchut@gmail.com")[EricBouchut\@gmail.com],
+      label-text("Blog", caps: false),
+      link("https://ericbouchut.com")[EricBouchut.com],
+      label-text("GitHub", caps: false),
+      link("https://github.com/ebouchut")[github.com/ebouchut],
+      label-text("LinkedIn", caps: false),
+      link("https://linkedin.com/in/ebouchut")[linkedin.com/in/ebouchut],
+    )
   ],
 )
 
@@ -148,9 +257,9 @@ especially software architecture, which comes into its own with AI.
 
 #skillrow("Programming", "Java, Ruby, Python, Shell, SQL — Spring Boot, Ruby on Rails")
 #skillrow("Databases", "PostgreSQL, MySQL")
-#skillrow("Systems and Cloud", "Linux, Windows — Docker, Docker Compose — CI/CD (GitHub Actions)")
+#skillrow("Systems and Cloud", "Linux, Windows — Docker, Docker Compose — CI/CD (GitHub Actions), Git")
 #skillrow("Web", "HTTP, HTML, CSS, JavaScript, Node.js — REST, MVC")
-#skillrow("Methodologies", "Agile, SCRUM — remote teamwork, technical documentation, Git")
+#skillrow("Methodologies", "Agile, Scrum, TDD, Design Patterns — remote teamwork, technical documentation")
 #skillrow("Cybersecurity", "Risk management, DevSecOps (CI/CD), secure programming (Python), pentesting (Metasploit, Nmap, Scapy)")
 
 // =====================================================================
@@ -160,38 +269,66 @@ especially software architecture, which comes into its own with AI.
 
 #timeline[
   #entry(
-    "Web Developer (work-study)", "Eureka", "Martigues, France", "Since June 2025",
+    "Web Developer (Java, Spring Boot)", "Eureka", "Martigues, France", "June 2025 – October 2026",
     desc: [Building responsive web applications, including #link("https://github.com/ebouchut/learn-dev")[learn-dev], a programming-learning platform.],
   )
   #entry(
-    "Open Source Contributor", "Loop and Trio", "Remote", "Since Jan. 2023",
-    desc: [Contributions to the open-source projects Loop and Trio: improving product documentation within a distributed 40-person team, configuring build tooling, and publishing the sites.],
+    "Open Source Contributor", "Loop and Trio", "Remote", "Since January 2023",
+    desc: [Documentation for #link("https://loopdocs.org")[Loop] and #link("https://triodocs.org/")[Trio], automated insulin-delivery systems, within a distributed 40-person team: writing, build and CI/CD configuration.],
   )
   #entry(
-    "Backend Ruby on Rails Developer", "HostnFly", "Paris (remote)", "Apr. 2022 – Nov. 2022",
-    desc: [Built the concierge back-office for listing apartments on Airbnb and BookingSync.],
+    "Backend Ruby on Rails Developer", "HostnFly", "Paris (remote)", "April 2022 – October 2022",
+    desc: [Development and maintenance of the concierge back-office for letting flats on Airbnb and BookingSync, with an AI optimising price and duration.],
   )
   #entry(
-    "Ruby on Rails and Java Developer", "LD Mobile / S4M", "Marseille", "Jan. 2014 – Nov. 2020",
-    desc: [Rails front-office with a REST API, technical knowledge base, and level-3 support.],
+    "Ruby on Rails and Java Developer", "LD Mobile / S4M / Locala", "Marseille", "January 2014 – November 2020",
+    desc: [Full-stack developer in a team of 9: Rails front-office, Java back-end, REST API exposing the DSP as a service, high volumes handled with Storm, Cassandra and Kafka. Created a knowledge base and a reference git-flow manual. Level-3 support.],
   )
   #entry(
-    "Web Developer", "Antidot", "Lambesc", "June 2010 – Dec. 2013",
+    "Web Developer", "Antidot", "Lambesc", "June 2010 – December 2013",
+    desc: [Designed and built a library to query, filter and display search-engine results inside a web page, used today by #link("https://www.fluidtopics.com")[Fluid Topics].],
   )
+  #entry(
+    "Earlier experience",
+    [#link("https://www.ericbouchut.com/en/blog/cv/#earlier-experience-1991-2009")[detailed on the blog CV]],
+    none,
+    "1991 – 2009",
+    hollow: true,
+  )
+]
+#v(0.3em)
 
-  #v(0.7em)
-  #sublabel("Earlier experience (1991 – 2009)")
-  #v(0.5em)
 
-  #entry("Software Developer", "Miyowa", "Marseille", "Feb. 2008 – Aug. 2009")
-  #entry("Product Developer", "BMC Software", "Aix-en-Provence", "Apr. 2001 – Jan. 2008")
-  #entry("Developer and Webmaster", "Perform", "Aix-en-Provence", "Oct. 1997 – Mar. 2001")
-  #entry("C++ and Java Software Engineer", "AL'X", "Lyon", "Nov. 1994 – Dec. 1997")
-  #entry("MINITEL and Audiotel Software Engineer", "CLV Maintenance Systèmes", "Paris", "Apr. 1994 – Oct. 1994")
-  #entry(
-    "IT Trainer", "Axis Digital", "Boulogne-Billancourt", "Jan. 1991 – Mar. 1994",
-    desc: [Courses: Shell, C, Unix system calls.],
-  )
+// =====================================================================
+//  SOFT SKILLS
+// =====================================================================
+// A horizontal band of pills, between the timeline and the credentials.
+//
+// Not the timeline's filled dot: that mark means "a position in time", and
+// reusing it here put six more dots 4pt from the timeline's own column, so
+// the eye read one continuous run of dots into the chronology.
+//
+// Grey and hairline-bordered on purpose -- the pills add a shape, not a
+// colour, so terracotta stays reserved for structure and these stay
+// subordinate. One row also extracts as one clean line for an ATS, where a
+// two-column grid interleaves its columns into false pairs.
+#section[Soft Skills]
+
+// Indented to TL so the pills start on the same left edge as the experience
+// entries above, which puts the two content columns in line. Conditional on
+// TIMELINE for the same reason `entry` is: the ATS build has no vertical rule
+// and no nodes, so an indent there would align with nothing.
+#pad(left: if TIMELINE { TL } else { 0pt })[
+  #for t in ("Rigorous", "Mentor", "Adaptable", "Curious", "Critical thinking", "System thinking") [
+    #box(
+      inset: (x: 7pt, y: 4pt),
+      outset: (y: 2pt),
+      stroke: 0.5pt + rule-col,
+      radius: 8pt,
+      fill: white.transparentize(40%),
+      text(size: 9pt, fill: muted)[#t],
+    )#h(4pt)
+  ]
 ]
 
 // =====================================================================
@@ -203,32 +340,24 @@ especially software architecture, which comes into its own with AI.
   columns: (1fr, 1fr),
   column-gutter: 20pt,
   [
-    #text(fill: faint, weight: "bold", size: 8.5pt)[#upper[Degrees]]
+    #label-text("Degrees")
     #v(0.6em)
-    *University Diploma in Human-Machine Interfaces and Networks* \
-    #text(fill: muted, size: 9pt)[Aix-Marseille University — 1990]
-    #v(0.4em)
-    *Two-Year Diploma in Computer Science (DUT)* \
-    #text(fill: muted, size: 9pt)[IUT Aix-en-Provence — 1989]
+    #credential([*University Diploma in Human-Machine Interfaces and Networks*], [Aix-Marseille University — 1990])
+    #credential([*Two-Year Diploma in Computer Science (DUT)*], [IUT Aix-en-Provence — 1989])
 
     #v(0.8em)
-    #text(fill: faint, weight: "bold", size: 8.5pt)[#upper[Languages]]
+    #label-text("Languages")
     #v(0.3em)
-    *French* — native \
-    *English* — #link("https://cert.efset.org/4ybGYX")[C1 #text(size: 9pt)[(EF SET, 2024)]]
+    #credential([*English* — #link("https://cert.efset.org/4ybGYX")[C1 (advanced)]], [EF SET — 2024])
+    *French* — native
   ],
   [
-    #text(fill: faint, weight: "bold", size: 8.5pt)[#upper[Certifications]]
+    #label-text("Certifications")
     #v(0.6em)
-    *Web and Mobile Web Developer* \
-    #text(fill: muted, size: 9pt)[RNCP 37674 (Level-5 Professional Qualification) — 2026]
-    #v(0.35em)
-    *TOSA Python 3* #text(fill: muted, size: 9pt)[— 2024]
-    #v(0.35em)
-    *POEC Cybersecurity* #text(fill: muted, size: 9pt)[— certified training, 2024]
-    #v(0.35em)
-    #link("https://certificate.bcdiploma.com/check/8AEFB8EA0140B750A45B5C30C13E2F320F2D746A07337296DAB5FF4D23789757ZmlaRlRBZHB6NTJtVEdObFQ1RUt4MEllUFJQRVRGYWxnZEx4Qjl6QmF1Y2Y0Wkll")[*Blockchain Developer*] #text(fill: muted, size: 9pt)[— 2021]
-    #v(0.35em)
-    *Web Developer* #text(fill: muted, size: 9pt)[— 2010]
+    #credential([*Web and Mobile Web Developer* (RNCP Level 5)], [Ministère du travail — 2026])
+    #credential([*Tosa Python 3*], [Isograd — 2024])
+    #credential([*POEC Cybersecurity*], [M2i — 2024])
+    #credential([#link("https://certificate.bcdiploma.com/check/8AEFB8EA0140B750A45B5C30C13E2F320F2D746A07337296DAB5FF4D23789757ZmlaRlRBZHB6NTJtVEdObFQ1RUt4MEllUFJQRVRGYWxnZEx4Qjl6QmF1Y2Y0Wkll")[*Blockchain Developer*]], [Alyra — 2021])
+    #credential([*Web Developer*], [Mach3 — 2010])
   ],
 )

@@ -113,31 +113,6 @@ with an AI optimising rental price and duration.
 **Skills used** : Ruby on Rails.
 
 
-### Solidity Developer — Bet-no-loss
-
-- **Company** : [Alyra](https://www.alyra.fr/) (Paris :globe_with_meridians:{ title="Remote" })
-- **Dates** : <time datetime="2021-01">January 2021</time> -
-      <time datetime="2021-06">June 2021</time>
-
-> Contribution to the open-source project **[Bet-no-loss](https://github.com/bet-no-loss/bet-no-loss#readme)**, a team of 5.
-> Creation of a distributed application on the Ethereum blockchain for betting
-> on a sports event without losing your stake.
-> This project was carried out as part of the *Blockchain Developer* programme at Alyra.
-
-
-- backend development in Solidity,
-- project documentation,
-- build and CI/CD configuration with GitHub Workflows and **Heroku**
-
-**Skills used**:
-
-<div style="column-count: 2; column-gap: 1em;" markdown>
-- Solidity,
-- Ethereum smart contracts,
-- GitHub Workflows,
-- Heroku.
-</div>
-
 ### Ruby on Rails and Java Developer — Locala
 
 - **Company** : [Locala](https://asklocala.com/fr) (Marseille)
@@ -334,10 +309,17 @@ Built MINITEL and Audiotel backend applications as well as a *natural language*
 > *Axis Digital* is an IT training organisation
 > specialising in programming languages, Unix, X11 and TCP/IP.
 
+Sharing my knowledge and helping each student grow 
+were at the heart of this experience.
 
-- Taught the *C Language*, *Unix Usage* and *Unix System Calls* courses,
-- designed then taught the *Advanced Unix Usage* course,
-- maintained and evolved MINITEL emulation software.
+I taught the courses “*C Programming*,” “*Unix for Users*” 
+and “*Unix System Calls*”, tailoring my explanations 
+to each group’s skill level. 
+Co-designed and then led the “*Advanced Unix for Users*” course, 
+which provided my first opportunity to structure the content of a course 
+from start to finish.
+
+At the same time, I maintained and developed a *MINITEL* emulation program, from fixing bugs to adding new features.
 
 **Skills used**:
 
@@ -364,7 +346,7 @@ timeline
         March – May 2010 : Web Developer programme (Mach3) : Web Developer certification
         Oct 2020 – May 2021 : Blockchain Developer programme (Alyra) : Blockchain Developer certification
     section Recent upskilling
-        March – June 2024 : Cybersecurity Developer programme (M2i) : Python certification (TOSA) : English certification (EFSET)
+        March – June 2024 : Cybersecurity Developer programme (M2i) : Python certification (TOSA) : English certification (EF SET)
         June 2025 – Oct 2026 : Web and Mobile Web Developer programme (La Plateforme) : Web and Mobile Web Developer certification RNCP-37674
 ```
 
@@ -418,7 +400,24 @@ timeline
 
 > Development of distributed applications on the Ethereum blockchain.
 
-**Skills** : Ethereum blockchain, smart contracts.
+Final project: **[Bet-no-loss](https://github.com/bet-no-loss/bet-no-loss#readme)**,
+a distributed application on the Ethereum blockchain for betting on a sports
+event without losing your stake, built by a team of 5 from
+<time datetime="2021-01">January</time> to <time datetime="2021-06">June 2021</time>.
+My contribution:
+
+- backend development in Solidity,
+- project documentation,
+- build and CI/CD configuration with GitHub Workflows and **Heroku**
+
+**Skills** :
+
+<div style="column-count: 2; column-gap: 1em;" markdown>
+- Ethereum blockchain,
+- smart contracts in Solidity,
+- GitHub Workflows,
+- Heroku.
+</div>
 
 
 ### Web Developer programme
@@ -474,7 +473,7 @@ timeline
 
 - **Web and Mobile Web Developer**, RNCP-37674 professional qualification (August 2026),
 - [**Python**](https://www.tosa.org/FR/Index?param=azRnM2xNUHBkQjJyelEyVmMzRWlrdVVWUVIyeDY2d3JYbVRIMHM0YWFxSGo3THRxMmtoMnl5OFV5TWhGcWl5dU1VcjBWU0R5a3VLZkpBM2wrWUxnWnc9PTo6p7f1rU0XpWZtu8CsGdXzCA) (*TOSA* June 2024),
-- [**English**](https://cert.efset.org/4ybGYX) (*EFSET* March 2024),
+- [**English**](https://cert.efset.org/4ybGYX) (*EF SET* March 2024),
 - [**Blockchain Developer**](https://certificate.bcdiploma.com/check/8AEFB8EA0140B750A45B5C30C13E2F320F2D746A07337296DAB5FF4D23789757ZmlaRlRBZHB6NTJtVEdObFQ1RUt4MEllUFJQRVRGYWxnZEx4Qjl6QmF1Y2Y0Wkll) (*Alyra* May 2021),
 - **Web Developer** (*Mach3* May 2010).
 
