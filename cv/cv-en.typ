@@ -264,18 +264,19 @@ especially software architecture, which comes into its own with AI.
   )
   #entry(
     "Open Source Contributor", "Loop and Trio", "Remote", "Since January 2023",
-    desc: [Contributions to the open-source projects #link("https://loopdocs.org")[Loop] and #link("https://triodocs.org/")[Trio]: improving product documentation within a distributed 40-person team, configuring build tooling, and publishing the sites.],
+    desc: [Documentation for #link("https://loopdocs.org")[Loop] and #link("https://triodocs.org/")[Trio], automated insulin-delivery systems, within a distributed 40-person team: writing, build and CI/CD configuration.],
   )
   #entry(
     "Backend Ruby on Rails Developer", "HostnFly", "Paris (remote)", "April 2022 – October 2022",
-    desc: [Built the concierge back-office for listing apartments on Airbnb and BookingSync.],
+    desc: [Development and maintenance of the concierge back-office for letting flats on Airbnb and BookingSync, with an AI optimising price and duration.],
   )
   #entry(
     "Ruby on Rails and Java Developer", "LD Mobile / S4M / Locala", "Marseille", "January 2014 – November 2020",
-    desc: [Rails front-office with a REST API, technical knowledge base, and level-3 support.],
+    desc: [Full-stack developer in a team of 9: Rails front-office, Java back-end, REST API exposing the DSP as a service, high volumes handled with Storm, Cassandra and Kafka. Created a knowledge base and a reference git-flow manual. Level-3 support.],
   )
   #entry(
     "Web Developer", "Antidot", "Lambesc", "June 2010 – December 2013",
+    desc: [Designed and built a library to query, filter and display search-engine results inside a web page, used today by #link("https://www.fluidtopics.com")[Fluid Topics].],
   )
   #entry(
     "Earlier experience",

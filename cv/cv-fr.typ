@@ -265,18 +265,19 @@ son sens avec l'IA.
   )
   #entry(
     "Contributeur Open Source", "Loop et Trio", "Télétravail", "Depuis Janvier 2023",
-    desc: [Contributions aux projets open source #link("https://loopdocs.org")[Loop] et #link("https://triodocs.org/")[Trio] : amélioration de la documentation produit au sein d'une équipe distribuée de 40 personnes, configuration des outils de build et publication des sites.],
+    desc: [Documentation de #link("https://loopdocs.org")[Loop] et #link("https://triodocs.org/")[Trio], systèmes automatisés d’administration d’insuline, au sein d’une équipe distribuée de 40 personnes : rédaction, configuration du build et de la CI/CD.],
   )
   #entry(
     "Développeur Backend Ruby on Rails", "HostnFly", "Paris (télétravail)", "Avril 2022 – Octobre 2022",
-    desc: [Développement du back-office de conciergerie pour la mise en location d'appartements sur Airbnb et BookingSync.],
+    desc: [Développement et maintenance du back-office de conciergerie pour la mise en location sur Airbnb et BookingSync, avec une IA qui optimise le prix et la durée.],
   )
   #entry(
     "Développeur Ruby on Rails et Java", "LD Mobile / S4M / Locala", "Marseille", "Janvier 2014 – Novembre 2020",
-    desc: [Front-office Rails avec API REST, base de connaissances technique, support de niveau 3.],
+    desc: [Développeur full-stack dans une équipe de 9 : front-office Rails, back-end Java, API REST exposant le DSP comme un service, gros volumes traités avec Storm, Cassandra et Kafka. Création d’une base de connaissances et d’un manuel de référence git-flow. Support de niveau 3.],
   )
   #entry(
     "Développeur Web", "Antidot", "Lambesc", "Juin 2010 – Décembre 2013",
+    desc: [Conception et réalisation d’une bibliothèque pour interroger, filtrer et afficher les résultats du moteur de recherche dans une page web, utilisée aujourd’hui par #link("https://www.fluidtopics.com")[Fluid Topics].],
   )
   #entry(
     "Expériences antérieures",
