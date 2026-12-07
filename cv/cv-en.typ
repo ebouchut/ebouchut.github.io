@@ -255,7 +255,7 @@ especially software architecture, which comes into its own with AI.
 // =====================================================================
 #section[Skills]
 
-#skillrow("Programming", "Java, Ruby, Python, Shell, SQL — Spring Boot, Ruby on Rails")
+#skillrow("Programming", "Java, Spring Boot, Ruby, Ruby on Rails, Python, Shell, SQL")
 #skillrow("Databases", "PostgreSQL, MySQL")
 #skillrow("Systems and Cloud", "Linux, Windows — Docker, Docker Compose — CI/CD (GitHub Actions), Git")
 #skillrow("Web", "HTTP, HTML, CSS, JavaScript, Node.js — REST, MVC")
@@ -270,23 +270,23 @@ especially software architecture, which comes into its own with AI.
 #timeline[
   #entry(
     "Web Developer (Java, Spring Boot)", "Eureka", "Martigues, France", "June 2025 – October 2026",
-    desc: [Building responsive web applications, including #link("https://github.com/ebouchut/learn-dev")[learn-dev], a programming-learning platform.],
+    desc: [Built responsive web applications, including #link("https://github.com/ebouchut/learn-dev")[learn-dev], a programming-learning platform.],
   )
   #entry(
     "Open Source Contributor", "Loop and Trio", "Remote", "Since January 2023",
-    desc: [Documentation for #link("https://loopdocs.org")[Loop] and #link("https://triodocs.org/")[Trio], automated insulin-delivery systems, within a distributed 40-person team: writing, build and CI/CD configuration.],
+    desc: [Co-write and maintain the documentation for #link("https://loopdocs.org")[Loop] and #link("https://triodocs.org/")[Trio], open-source Automated Insulin-Delivery systems for Type 1 diabetes, within a distributed 40-person team. Configure the build and CI/CD pipeline.],
   )
   #entry(
     "Backend Ruby on Rails Developer", "HostnFly", "Paris (remote)", "April 2022 – October 2022",
-    desc: [Development and maintenance of the concierge back-office for letting flats on Airbnb and BookingSync, with an AI optimising price and duration.],
+    desc: [Development and maintenance of the concierge back-office for letting flats on Airbnb and BookingSync, with an AI optimizing price and duration.],
   )
   #entry(
     "Ruby on Rails and Java Developer", "LD Mobile / S4M / Locala", "Marseille", "January 2014 – November 2020",
-    desc: [Full-stack developer in a team of 9: Rails front-office, Java back-end, REST API exposing the DSP as a service, high volumes handled with Storm, Cassandra and Kafka. Created a knowledge base and a reference git-flow manual. Level-3 support.],
+    desc: [Full-stack developer in a team of 9 on a self-service mobile advertising platform (programmatic, real-time bidding). Built the REST API exposing the ad-buying platform as a service; developed Rails front-office and Java back-end features; worked with Storm, Cassandra and Kafka to handle high request volumes. Created a technical knowledge base and the git-flow manual adopted as the team reference. Level-3 support on complex production issues.],
   )
   #entry(
     "Web Developer", "Antidot", "Lambesc", "June 2010 – December 2013",
-    desc: [Designed and built a library to query, filter and display search-engine results inside a web page, used today by #link("https://www.fluidtopics.com")[Fluid Topics].],
+    desc: [Designed and built the search-widget technology (Java, GWT) behind #link("https://www.fluidtopics.com")[Fluid Topics], Antidot’s flagship product: embeddable components to query, filter and display enterprise search results.],
   )
   #entry(
     "Earlier experience",
@@ -334,30 +334,34 @@ especially software architecture, which comes into its own with AI.
 // =====================================================================
 //  EDUCATION AND CERTIFICATIONS
 // =====================================================================
-#section[Education and Certifications]
+#section[Education]
 
 #grid(
   columns: (1fr, 1fr),
   column-gutter: 20pt,
   [
-    #label-text("Degrees")
+    #label-text("Programs")
     #v(0.6em)
-    #credential([*University Diploma in Human-Machine Interfaces and Networks*], [Aix-Marseille University — 1990])
-    #credential([*Two-Year Diploma in Computer Science (DUT)*], [IUT Aix-en-Provence — 1989])
+    #credential([*Web and Mobile Web Developer*], [La Plateforme — 2025 – 2026])
+    #credential([*POEC Cybersecurity*], [M2i — 2024])
 
     #v(0.8em)
-    #label-text("Languages")
+    #label-text("Degrees")
     #v(0.3em)
-    #credential([*English* — #link("https://cert.efset.org/4ybGYX")[C1 (advanced)]], [EF SET — 2024])
-    *French* — native
+    #credential([*University Diploma in Human-Machine Interfaces and Networks*], [Aix-Marseille University — 1990])
+    #credential([*Two-Year Diploma in Computer Science (DUT)*], [IUT Aix-en-Provence — 1989])
   ],
   [
     #label-text("Certifications")
     #v(0.6em)
     #credential([*Web and Mobile Web Developer* (RNCP Level 5)], [Ministère du travail — 2026])
     #credential([*Tosa Python 3*], [Isograd — 2024])
-    #credential([*POEC Cybersecurity*], [M2i — 2024])
     #credential([#link("https://certificate.bcdiploma.com/check/8AEFB8EA0140B750A45B5C30C13E2F320F2D746A07337296DAB5FF4D23789757ZmlaRlRBZHB6NTJtVEdObFQ1RUt4MEllUFJQRVRGYWxnZEx4Qjl6QmF1Y2Y0Wkll")[*Blockchain Developer*]], [Alyra — 2021])
-    #credential([*Web Developer*], [Mach3 — 2010])
+
+    #v(0.8em)
+    #label-text("Languages")
+    #v(0.3em)
+    #credential([*English* — #link("https://cert.efset.org/4ybGYX")[C1 (advanced)]], [EF SET — 2024])
+    *French* — native
   ],
 )

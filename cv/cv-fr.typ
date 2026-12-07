@@ -256,7 +256,7 @@ son sens avec l'IA.
 // =====================================================================
 #section[Domaines de compétence]
 
-#skillrow("Programmation", "Java, Ruby, Python, Shell, SQL — Spring Boot, Ruby on Rails")
+#skillrow("Programmation", "Java, Spring Boot, Ruby, Ruby on Rails, Python, Shell, SQL")
 #skillrow("Bases de données", "PostgreSQL, MySQL")
 #skillrow("Système et Cloud", "Linux, Windows — Docker, Docker Compose — CI/CD (GitHub Actions), Git")
 #skillrow("Web", "HTTP, HTML, CSS, JavaScript, Node.js — REST, MVC")
@@ -271,11 +271,11 @@ son sens avec l'IA.
 #timeline[
   #entry(
     "Développeur Web (Java, Spring Boot)", "Eureka", "Martigues, France", "Juin 2025 – Octobre 2026",
-    desc: [Développement d'applications web responsive, dont #link("https://github.com/ebouchut/learn-dev")[learn-dev], une plateforme d'apprentissage de la programmation.],
+    desc: [Développement d'applications web responsive, dont #link("https://github.com/ebouchut/learn-dev")[learn-dev], plateforme d'apprentissage de la programmation.],
   )
   #entry(
     "Contributeur Open Source", "Loop et Trio", "Télétravail", "Depuis Janvier 2023",
-    desc: [Documentation de #link("https://loopdocs.org")[Loop] et #link("https://triodocs.org/")[Trio], systèmes automatisés d’administration d’insuline, au sein d’une équipe distribuée de 40 personnes : rédaction, configuration du build et de la CI/CD.],
+    desc: [Co-rédaction et maintenance de la documentation de #link("https://loopdocs.org")[Loop] et #link("https://triodocs.org/")[Trio], systèmes open source d’administration automatisée d’insuline pour le diabète de type 1, au sein d’une équipe distribuée de 40 personnes. Configuration du build et de la CI/CD.],
   )
   #entry(
     "Développeur Backend Ruby on Rails", "HostnFly", "Paris (télétravail)", "Avril 2022 – Octobre 2022",
@@ -283,11 +283,11 @@ son sens avec l'IA.
   )
   #entry(
     "Développeur Ruby on Rails et Java", "LD Mobile / S4M / Locala", "Marseille", "Janvier 2014 – Novembre 2020",
-    desc: [Développeur full-stack dans une équipe de 9 : front-office Rails, back-end Java, API REST exposant le DSP comme un service, gros volumes traités avec Storm, Cassandra et Kafka. Création d’une base de connaissances et d’un manuel de référence git-flow. Support de niveau 3.],
+    desc: [Développeur full-stack dans une équipe de 9 sur une plateforme publicitaire mobile en libre-service (programmatique, enchères en temps réel). Réalisation de l’API REST exposant la plateforme d’achat publicitaire comme un service. Développement du front-office Rails et de fonctionnalités back-end Java. Traitement de gros volumes de requêtes avec Storm, Cassandra et Kafka. Création de la base de connaissances technique et du manuel git-flow de référence de l’équipe. Support de niveau 3 sur des incidents de production complexes.],
   )
   #entry(
     "Développeur Web", "Antidot", "Lambesc", "Juin 2010 – Décembre 2013",
-    desc: [Conception et réalisation d’une bibliothèque pour interroger, filtrer et afficher les résultats du moteur de recherche dans une page web, utilisée aujourd’hui par #link("https://www.fluidtopics.com")[Fluid Topics].],
+    desc: [Conception et réalisation de la technologie de widgets de recherche (Java, GWT) derrière #link("https://www.fluidtopics.com")[Fluid Topics], le produit phare d’Antidot : composants intégrables pour interroger, filtrer et afficher des résultats de recherche.],
   )
   #entry(
     "Expériences antérieures",
@@ -335,30 +335,33 @@ son sens avec l'IA.
 // =====================================================================
 //  FORMATION et CERTIFICATIONS
 // =====================================================================
-#section[Formation et certifications]
+#section[Formation]
 
 #grid(
   columns: (1fr, 1fr),
   column-gutter: 20pt,
   [
-    #label-text("Diplômes")
+    #label-text("Formations")
     #v(0.6em)
-    #credential([*DU Interfaces Hommes, Machines et Réseaux*], [Université Aix-Marseille — 1990])
-    #credential([*DUT Informatique*], [IUT Aix-en-Provence — 1989])
+    #credential([*Développeur Web et Web Mobile*], [La Plateforme — 2025 – 2026])
+    #credential([*POEC Cybersécurité*], [M2i — 2024])
 
     #v(0.8em)
-    #label-text("Langues")
+    #label-text("Diplômes")
     #v(0.3em)
-    #credential([*Anglais* — niveau #link("https://cert.efset.org/4ybGYX")[C1 (avancé)]], [EF SET — 2024])
-    *Français* — langue maternelle
+    #credential([*DU Interfaces Hommes, Machines et Réseaux*], [Université Aix-Marseille — 1990])
+    #credential([*DUT Informatique*], [IUT Aix-en-Provence — 1989])
   ],
   [
     #label-text("Certifications")
     #v(0.6em)
     #credential([*Développeur Web et Web Mobile* (RNCP niveau 5)], [Ministère du travail — 2026])
     #credential([*Tosa Python 3*], [Isograd — 2024])
-    #credential([*POEC Cybersécurité*], [M2i — 2024])
     #credential([#link("https://certificate.bcdiploma.com/check/8AEFB8EA0140B750A45B5C30C13E2F320F2D746A07337296DAB5FF4D23789757ZmlaRlRBZHB6NTJtVEdObFQ1RUt4MEllUFJQRVRGYWxnZEx4Qjl6QmF1Y2Y0Wkll")[*Développeur Blockchain*]], [Alyra — 2021])
-    #credential([*Développeur Web*], [Mach3 — 2010])
+
+    #v(0.8em)
+    #label-text("Langues")
+    #v(0.3em)
+    #credential([*Anglais* — niveau #link("https://cert.efset.org/4ybGYX")[C1 (avancé)]], [EF SET — 2024])
   ],
 )
