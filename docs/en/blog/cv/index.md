@@ -23,7 +23,7 @@ tags:
 
 ## Profile
 
-Software engineer, mainly backend, with several years of Java experience. Used to working in distributed, remote teams, I have worked in organisations of every size and contributed to open source projects. I enjoy explaining, sharing what I know, learning in public, and keeping up with how the field evolves — software architecture in particular, which takes on a new meaning with AI.
+Software engineer, mainly backend, with several years of Java experience. Used to working in distributed, remote teams, I have worked in organizations of every size and contributed to open source projects. I enjoy explaining, sharing what I know, learning in public, and keeping up with how the field evolves — software architecture in particular, which takes on a new meaning with AI.
 
 I am looking for a permanent software engineering position in the Aix-en-Provence — Marseille area.
 
@@ -45,7 +45,7 @@ that I co-wrote.
 I have written several articles about **Git**, such as [*Git Stash Internals*](../posts/2021-07-22-git-stash-internals.md) and
 [*Git Flow*](https://github.com/ebouchut/learn-git/wiki/Git-Flow).
 
-At the end of a 16-month work-study programme,
+At the end of a 16-month work-study program,
 I earned the **Web and Mobile Web Developer** qualification.
 
 **Core skills**:
@@ -63,7 +63,7 @@ I earned the **Web and Mobile Web Developer** qualification.
 
 <div style="column-count: 2; column-gap: 1em;" markdown>
 - technical curiosity,
-- rigour and organisation,
+- rigor and organization,
 - teaching ability and written communication,
 - teamwork.
 </div>
@@ -108,7 +108,7 @@ Contributions to the [LoopDocs](https://loopdocs.org) and [TrioDocs](https://tri
 
 Development and maintenance of the concierge back-office
 used to list properties on Airbnb and BookingSync,
-with an AI optimising rental price and duration.
+with an AI optimizing rental price and duration.
 
 **Skills used** : Ruby on Rails.
 
@@ -145,7 +145,7 @@ with an AI optimising rental price and duration.
 
 > LD Mobile built NetADge, a self-service mobile DSP letting advertisers buy
 > mobile ad placements programmatically and target them
-> on criteria such as geolocation, demographics, interests and behaviour.
+> on criteria such as geolocation, demographics, interests and behavior.
 
 As a full-stack developer in a team of 9,
 I worked both on the front office with Ruby on Rails and on the backend in Java.
@@ -175,7 +175,7 @@ I also used big-data tools and frameworks such as *Storm*, *Cassandra* and *Kafk
 
 > Antidot is a private search engine company providing businesses
 > with a content delivery platform helping them
-> organise and share their knowledge.
+> organize and share their knowledge.
 
 - Designed and built a library of widgets embedded in a web page
   to query the search engine, filter and display results.  
@@ -251,7 +251,7 @@ I also used big-data tools and frameworks such as *Storm*, *Cassandra* and *Kafk
 
 - Designed and built the web-based CRM software in *ColdFusion*,
 - managed and evolved the website,
-- contributed to software for discovering and visualising TCP/IP network topology.
+- contributed to software for discovering and visualizing TCP/IP network topology.
 
 **Skills used**:
 
@@ -271,7 +271,7 @@ I also used big-data tools and frameworks such as *Storm*, *Cassandra* and *Kafk
 > AL'X is an IT services company working mainly with Assistance Publique-Hôpitaux de Paris.
 
 Development of an application that prefigured what later became
-the computerised medical record.
+the computerized medical record.
 
 **Skills used** : C++, Java, X11.
 
@@ -306,8 +306,8 @@ Built MINITEL and Audiotel backend applications as well as a *natural language*
 - **Dates** : <time datetime="1991-01">January 1991</time> -
           <time datetime="1994-03">March 1994</time> (3 years 3 months)
 
-> *Axis Digital* is an IT training organisation
-> specialising in programming languages, Unix, X11 and TCP/IP.
+> *Axis Digital* is an IT training organization
+> specializing in programming languages, Unix, X11 and TCP/IP.
 
 Sharing my knowledge and helping each student grow 
 were at the heart of this experience.
@@ -342,21 +342,21 @@ timeline
     section Initial education
         1987 – 1989 : Two-year Computer Science Diploma (IUT Aix Marseille)
         1989 – 1990 : University Diploma in HCI and Networks (Université Aix Marseille)
-    section Career changes and specialisations
-        March – May 2010 : Web Developer programme (Mach3) : Web Developer certification
-        Oct 2020 – May 2021 : Blockchain Developer programme (Alyra) : Blockchain Developer certification
+    section Career changes and specializations
+        March – May 2010 : Web Developer program (Mach3) : Web Developer certification
+        Oct 2020 – May 2021 : Blockchain Developer program (Alyra) : Blockchain Developer certification
     section Recent upskilling
-        March – June 2024 : Cybersecurity Developer programme (M2i) : Python certification (TOSA) : English certification (EF SET)
-        June 2025 – Oct 2026 : Web and Mobile Web Developer programme (La Plateforme) : Web and Mobile Web Developer certification RNCP-37674
+        March – June 2024 : Cybersecurity Developer program (M2i) : Python certification (TOSA) : English certification (EF SET)
+        June 2025 – Oct 2026 : Web and Mobile Web Developer program (La Plateforme) : Web and Mobile Web Developer certification RNCP-37674
 ```
 
 
-### Web and Mobile Web Developer programme
+### Web and Mobile Web Developer program
 
 - **Institution** : [La Plateforme](https://laplateforme.io/)
 - **Dates** : <time datetime="2025-06">June 2025</time> - <time datetime="2026-10">October 2026</time> (16 months)
 
-> Work-study programme leading to the *Développeur Web et Web Mobile* professional qualification (RNCP level 5).
+> Work-study program leading to the *Développeur Web et Web Mobile* professional qualification (RNCP level 5).
 
 [Portfolio submitted for the qualification](https://github.com/ebouchut/bouchut-eric-dossiers-pros-DWWM#readme)
 
@@ -366,17 +366,17 @@ timeline
 - web front end: [HTML, CSS](https://github.com/ebouchut-laplateforme/project-html-css-form#layout), Javascript,
 - back end: Java, Spring Boot, Spring MVC, Spring Data JPA, Spring Security, REST API,
 - databases: MySQL and [PostgreSQL](https://github.com/ebouchut/learn-dev?tab=contributing-ov-file#database),
-- containerisation with **[Docker](https://github.com/ebouchut/learn-dev?tab=readme-ov-file#package-for-production-docker)** and **[Docker Compose](https://github.com/ebouchut/learn-dev?tab=readme-ov-file#docker-terminology)**,
+- containerization with **[Docker](https://github.com/ebouchut/learn-dev?tab=readme-ov-file#package-for-production-docker)** and **[Docker Compose](https://github.com/ebouchut/learn-dev?tab=readme-ov-file#docker-terminology)**,
 - project management: [GitHub Project](https://github.com/users/ebouchut/projects/7), [Issues](https://github.com/ebouchut/learn-dev/issues?q=is:issue%20state:closed), [Pull requests](https://github.com/ebouchut/learn-dev/pulls?q=is:pr+is:closed)
 - Agile methodology, Scrum, Kanban.
 </div>
 
-### Cybersecurity Developer programme
+### Cybersecurity Developer program
 
 - **Institution** : [M2i Formation](https://www.m2iformation.fr)
 - **Dates** : <time datetime="2024-03">March 2024</time> - <time datetime="2024-06">June 2024</time>
 
-> The certified **Cybersecurity Developer** programme (POEC) at *M2i Formation*
+> The certified **Cybersecurity Developer** program (POEC) at *M2i Formation*
 > gave me a working grasp of how systems and applications are secured.
 > It covers a broad range of skills, from security best practices
 > (DevSecOps) to Linux and Windows system administration, pentesting
@@ -392,7 +392,7 @@ timeline
 </div>
 
 
-### Blockchain Developer programme
+### Blockchain Developer program
 
 - **Institution** : [Alyra, the blockchain and AI school](https://www.alyra.fr/)
 - **Dates** : <time datetime="2020-10">October 2020</time> - <time datetime="2021-05">May 2021</time>
@@ -420,7 +420,7 @@ My contribution:
 </div>
 
 
-### Web Developer programme
+### Web Developer program
 
 - **Institution** : Mach3 (Ingenium Group)
 - **Dates** : <time datetime="2010-03">March 2010</time> - <time datetime="2010-05">May 2010</time>
@@ -435,7 +435,7 @@ My contribution:
 - **Institution** : Université Aix Marseille
 - **Dates** : <time datetime="1989">1989</time> - <time datetime="1990">1990</time>
 
-> Post-diploma university programme going deeper into Unix systems
+> Post-diploma university program going deeper into Unix systems
 > programming, shell scripting
 > and TCP/IP networking fundamentals.
 
@@ -454,7 +454,7 @@ My contribution:
 - **Institution** : IUT Aix Marseille
 - **Dates** : <time datetime="1987">1987</time> - <time datetime="1989">1989</time>
 
->Two-year higher education programme laying the fundamentals of computing:
+>Two-year higher education program laying the fundamentals of computing:
 >algorithms, programming in C and Pascal, Unix systems and TCP/IP networking.
 >Some of those foundations still serve me today.
 
