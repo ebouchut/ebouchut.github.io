@@ -343,7 +343,7 @@ son sens avec l'IA.
   [
     #label-text("Formation et diplômes")
     #v(0.6em)
-    #credential([*Formation Développeur Web*], [La Plateforme — 2025 – 2026])
+    #credential([*Formation Développeur Web et Web Mobile*], [La Plateforme — 2025 – 2026])
     #credential([*POEC Cybersécurité*], [M2i — 2024])
     #credential([*DU Interfaces Hommes, Machines et Réseaux*], [Université Aix-Marseille — 1990])
     #credential([*DUT Informatique*], [IUT Aix-en-Provence — 1989])

@@ -342,7 +342,7 @@ especially software architecture, which comes into its own with AI.
   [
     #label-text("Training and degrees")
     #v(0.6em)
-    #credential([*Web Developer programme*], [La Plateforme — 2025 – 2026])
+    #credential([*Web and Mobile Web Developer Program*], [La Plateforme — 2025 – 2026])
     #credential([*POEC Cybersecurity*], [M2i — 2024])
     #credential([*University Diploma in Human-Machine Interfaces and Networks*], [Aix-Marseille University — 1990])
     #credential([*Two-Year Diploma in Computer Science (DUT)*], [IUT Aix-en-Provence — 1989])
