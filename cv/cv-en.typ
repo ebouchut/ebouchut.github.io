@@ -342,7 +342,7 @@ especially software architecture, which comes into its own with AI.
   [
     #label-text("Programs")
     #v(0.6em)
-    #credential([*Web and Mobile Web Developer Program*], [La Plateforme — 2025 – 2026])
+    #credential([*Web and Mobile Web Developer*], [La Plateforme — 2025 – 2026])
     #credential([*POEC Cybersecurity*], [M2i — 2024])
 
     #v(0.8em)

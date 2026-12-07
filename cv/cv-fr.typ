@@ -343,7 +343,7 @@ son sens avec l'IA.
   [
     #label-text("Formations")
     #v(0.6em)
-    #credential([*Formation Développeur Web et Web Mobile*], [La Plateforme — 2025 – 2026])
+    #credential([*Développeur Web et Web Mobile*], [La Plateforme — 2025 – 2026])
     #credential([*POEC Cybersécurité*], [M2i — 2024])
 
     #v(0.8em)
