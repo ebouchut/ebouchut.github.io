@@ -340,8 +340,9 @@ especially software architecture, which comes into its own with AI.
   columns: (1fr, 1fr),
   column-gutter: 20pt,
   [
-    #label-text("Degrees")
+    #label-text("Training and degrees")
     #v(0.6em)
+    #credential([*POEC Cybersecurity*], [M2i — 2024])
     #credential([*University Diploma in Human-Machine Interfaces and Networks*], [Aix-Marseille University — 1990])
     #credential([*Two-Year Diploma in Computer Science (DUT)*], [IUT Aix-en-Provence — 1989])
   ],
@@ -350,7 +351,6 @@ especially software architecture, which comes into its own with AI.
     #v(0.6em)
     #credential([*Web and Mobile Web Developer* (RNCP Level 5)], [Ministère du travail — 2026])
     #credential([*Tosa Python 3*], [Isograd — 2024])
-    #credential([*POEC Cybersecurity*], [M2i — 2024])
     #credential([#link("https://certificate.bcdiploma.com/check/8AEFB8EA0140B750A45B5C30C13E2F320F2D746A07337296DAB5FF4D23789757ZmlaRlRBZHB6NTJtVEdObFQ1RUt4MEllUFJQRVRGYWxnZEx4Qjl6QmF1Y2Y0Wkll")[*Blockchain Developer*]], [Alyra — 2021])
 
     #v(0.8em)
