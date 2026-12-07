@@ -287,7 +287,7 @@ son sens avec l'IA.
   )
   #entry(
     "Développeur Web", "Antidot", "Lambesc", "Juin 2010 – Décembre 2013",
-    desc: [Conception et réalisation de la technologie de widgets de recherche (Java, GWT) derrière #link("https://www.fluidtopics.com")[Fluid Topics], le produit phare d’Antidot : composants intégrables pour interroger, filtrer et afficher des résultats de recherche.],
+    desc: [Conception et réalisation des widgets de recherche (Java, GWT) derrière #link("https://www.fluidtopics.com")[Fluid Topics], le produit phare d’Antidot : composants intégrables pour interroger, filtrer et afficher des résultats de recherche.],
   )
   #entry(
     "Expériences antérieures",
