@@ -252,9 +252,9 @@ des évolutions technologiques, notamment l'architecture logicielle qui prend to
 son sens avec l'IA.
 
 // =====================================================================
-//  DOMAINES DE COMPÉTENCE
+//  COMPÉTENCES
 // =====================================================================
-#section[Domaines de compétence]
+#section[Compétences]
 
 #skillrow("Programmation", "Java, Spring Boot, Ruby, Ruby on Rails, Python, Shell, SQL")
 #skillrow("Bases de données", "PostgreSQL, MySQL")
