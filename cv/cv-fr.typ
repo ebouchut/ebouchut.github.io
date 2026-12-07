@@ -350,7 +350,6 @@ son sens avec l'IA.
     #label-text("Langues")
     #v(0.3em)
     #credential([*Anglais* — niveau #link("https://cert.efset.org/4ybGYX")[C1 (avancé)]], [EF SET — 2024])
-    *Français* — langue maternelle
   ],
   [
     #label-text("Certifications")
