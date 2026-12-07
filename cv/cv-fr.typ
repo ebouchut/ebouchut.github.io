@@ -271,11 +271,11 @@ son sens avec l'IA.
 #timeline[
   #entry(
     "Développeur Web (Java, Spring Boot)", "Eureka", "Martigues, France", "Juin 2025 – Octobre 2026",
-    desc: [Développement d'applications web responsive, dont #link("https://github.com/ebouchut/learn-dev")[learn-dev], une plateforme d'apprentissage de la programmation.],
+    desc: [Développement d'applications web responsive, dont #link("https://github.com/ebouchut/learn-dev")[learn-dev], plateforme d'apprentissage de la programmation.],
   )
   #entry(
     "Contributeur Open Source", "Loop et Trio", "Télétravail", "Depuis Janvier 2023",
-    desc: [Documentation de #link("https://loopdocs.org")[Loop] et #link("https://triodocs.org/")[Trio], systèmes automatisés d’administration d’insuline, au sein d’une équipe distribuée de 40 personnes : rédaction, configuration du build et de la CI/CD.],
+    desc: [Co-rédaction et maintenance de la documentation de #link("https://loopdocs.org")[Loop] et #link("https://triodocs.org/")[Trio], systèmes open source d’administration automatisée d’insuline pour le diabète de type 1, au sein d’une équipe distribuée de 40 personnes. Configuration du build et de la CI/CD.],
   )
   #entry(
     "Développeur Backend Ruby on Rails", "HostnFly", "Paris (télétravail)", "Avril 2022 – Octobre 2022",
@@ -283,11 +283,11 @@ son sens avec l'IA.
   )
   #entry(
     "Développeur Ruby on Rails et Java", "LD Mobile / S4M / Locala", "Marseille", "Janvier 2014 – Novembre 2020",
-    desc: [Développeur full-stack dans une équipe de 9 : front-office Rails, back-end Java, API REST exposant le DSP comme un service, gros volumes traités avec Storm, Cassandra et Kafka. Création d’une base de connaissances et d’un manuel de référence git-flow. Support de niveau 3.],
+    desc: [Développeur full-stack dans une équipe de 9 sur une plateforme publicitaire mobile en libre-service (programmatique, enchères en temps réel). Réalisation de l’API REST exposant la plateforme d’achat publicitaire comme un service. Développement du front-office Rails et de fonctionnalités back-end Java. Traitement de gros volumes de requêtes avec Storm, Cassandra et Kafka. Création de la base de connaissances technique et du manuel git-flow de référence de l’équipe. Support de niveau 3 sur des incidents de production complexes.],
   )
   #entry(
     "Développeur Web", "Antidot", "Lambesc", "Juin 2010 – Décembre 2013",
-    desc: [Conception et réalisation d’une bibliothèque pour interroger, filtrer et afficher les résultats du moteur de recherche dans une page web, utilisée aujourd’hui par #link("https://www.fluidtopics.com")[Fluid Topics].],
+    desc: [Conception et réalisation de la technologie de widgets de recherche (Java, GWT) derrière #link("https://www.fluidtopics.com")[Fluid Topics], le produit phare d’Antidot : composants intégrables pour interroger, filtrer et afficher des résultats de recherche.],
   )
   #entry(
     "Expériences antérieures",
