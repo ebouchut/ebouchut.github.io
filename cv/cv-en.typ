@@ -340,10 +340,14 @@ especially software architecture, which comes into its own with AI.
   columns: (1fr, 1fr),
   column-gutter: 20pt,
   [
-    #label-text("Training and degrees")
+    #label-text("Programs")
     #v(0.6em)
     #credential([*Web and Mobile Web Developer Program*], [La Plateforme — 2025 – 2026])
     #credential([*POEC Cybersecurity*], [M2i — 2024])
+
+    #v(0.8em)
+    #label-text("Degrees")
+    #v(0.3em)
     #credential([*University Diploma in Human-Machine Interfaces and Networks*], [Aix-Marseille University — 1990])
     #credential([*Two-Year Diploma in Computer Science (DUT)*], [IUT Aix-en-Provence — 1989])
   ],
