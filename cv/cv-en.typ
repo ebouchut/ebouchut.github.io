@@ -278,7 +278,7 @@ especially software architecture, which comes into its own with AI.
   )
   #entry(
     "Backend Ruby on Rails Developer", "HostnFly", "Paris (remote)", "April 2022 – October 2022",
-    desc: [Development and maintenance of the concierge back-office for letting flats on Airbnb and BookingSync, with an AI optimising price and duration.],
+    desc: [Development and maintenance of the concierge back-office for letting flats on Airbnb and BookingSync, with an AI optimizing price and duration.],
   )
   #entry(
     "Ruby on Rails and Java Developer", "LD Mobile / S4M / Locala", "Marseille", "January 2014 – November 2020",
