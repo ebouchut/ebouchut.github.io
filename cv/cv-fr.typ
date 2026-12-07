@@ -256,7 +256,7 @@ son sens avec l'IA.
 // =====================================================================
 #section[Domaines de compétence]
 
-#skillrow("Programmation", "Java, Ruby, Python, Shell, SQL — Spring Boot, Ruby on Rails")
+#skillrow("Programmation", "Java, Spring Boot, Ruby, Ruby on Rails, Python, Shell, SQL")
 #skillrow("Bases de données", "PostgreSQL, MySQL")
 #skillrow("Système et Cloud", "Linux, Windows — Docker, Docker Compose — CI/CD (GitHub Actions), Git")
 #skillrow("Web", "HTTP, HTML, CSS, JavaScript, Node.js — REST, MVC")

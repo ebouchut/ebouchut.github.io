@@ -255,7 +255,7 @@ especially software architecture, which comes into its own with AI.
 // =====================================================================
 #section[Skills]
 
-#skillrow("Programming", "Java, Ruby, Python, Shell, SQL — Spring Boot, Ruby on Rails")
+#skillrow("Programming", "Java, Spring Boot, Ruby, Ruby on Rails, Python, Shell, SQL")
 #skillrow("Databases", "PostgreSQL, MySQL")
 #skillrow("Systems and Cloud", "Linux, Windows — Docker, Docker Compose — CI/CD (GitHub Actions), Git")
 #skillrow("Web", "HTTP, HTML, CSS, JavaScript, Node.js — REST, MVC")
