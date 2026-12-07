@@ -335,7 +335,7 @@ son sens avec l'IA.
 // =====================================================================
 //  FORMATION et CERTIFICATIONS
 // =====================================================================
-#section[Formation et certifications]
+#section[Formation]
 
 #grid(
   columns: (1fr, 1fr),

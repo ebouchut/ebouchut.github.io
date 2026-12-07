@@ -334,7 +334,7 @@ especially software architecture, which comes into its own with AI.
 // =====================================================================
 //  EDUCATION AND CERTIFICATIONS
 // =====================================================================
-#section[Education and Certifications]
+#section[Education]
 
 #grid(
   columns: (1fr, 1fr),
