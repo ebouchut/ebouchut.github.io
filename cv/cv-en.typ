@@ -270,11 +270,11 @@ especially software architecture, which comes into its own with AI.
 #timeline[
   #entry(
     "Web Developer (Java, Spring Boot)", "Eureka", "Martigues, France", "June 2025 – October 2026",
-    desc: [Building responsive web applications, including #link("https://github.com/ebouchut/learn-dev")[learn-dev], a programming-learning platform.],
+    desc: [Built responsive web applications, including #link("https://github.com/ebouchut/learn-dev")[learn-dev], a programming-learning platform.],
   )
   #entry(
     "Open Source Contributor", "Loop and Trio", "Remote", "Since January 2023",
-    desc: [Documentation for #link("https://loopdocs.org")[Loop] and #link("https://triodocs.org/")[Trio], automated insulin-delivery systems, within a distributed 40-person team: writing, build and CI/CD configuration.],
+    desc: [Co-write and maintain the documentation for #link("https://loopdocs.org")[Loop] and #link("https://triodocs.org/")[Trio], open-source Automated Insulin-Delivery systems for Type 1 diabetes, within a distributed 40-person team. Configure the build and CI/CD pipeline.],
   )
   #entry(
     "Backend Ruby on Rails Developer", "HostnFly", "Paris (remote)", "April 2022 – October 2022",
@@ -282,11 +282,11 @@ especially software architecture, which comes into its own with AI.
   )
   #entry(
     "Ruby on Rails and Java Developer", "LD Mobile / S4M / Locala", "Marseille", "January 2014 – November 2020",
-    desc: [Full-stack developer in a team of 9: Rails front-office, Java back-end, REST API exposing the DSP as a service, high volumes handled with Storm, Cassandra and Kafka. Created a knowledge base and a reference git-flow manual. Level-3 support.],
+    desc: [Full-stack developer in a team of 9 on a self-service mobile advertising platform (programmatic, real-time bidding). Built the REST API exposing the ad-buying platform as a service; developed Rails front-office and Java back-end features; worked with Storm, Cassandra and Kafka to handle high request volumes. Created a technical knowledge base and the git-flow manual adopted as the team reference. Level-3 support on complex production issues.],
   )
   #entry(
     "Web Developer", "Antidot", "Lambesc", "June 2010 – December 2013",
-    desc: [Designed and built a library to query, filter and display search-engine results inside a web page, used today by #link("https://www.fluidtopics.com")[Fluid Topics].],
+    desc: [Designed and built the search-widget technology (Java, GWT) behind #link("https://www.fluidtopics.com")[Fluid Topics], Antidot’s flagship product: embeddable components to query, filter and display enterprise search results.],
   )
   #entry(
     "Earlier experience",
