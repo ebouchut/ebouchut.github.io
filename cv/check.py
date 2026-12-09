@@ -152,17 +152,30 @@ def problems(pdf: Pdf) -> list[str]:
     # Checked on the text an ATS would read *and* on the link targets: a
     # `tel:` annotation whose visible label is something else would otherwise
     # pass unseen.
+    #
+    # Neither message repeats what it found, and that is the point. This check
+    # runs in CI, whose logs are public and durable, so echoing the number
+    # would leak it a second time -- to a wider audience than the PDF being
+    # complained about, and for longer. The operator needs to know *which*
+    # file is at fault, which the FAIL line above already states; the counts
+    # below exist only so a false match on a long run of digits can be
+    # told apart from a real number.
+    #
+    # Do not put the value back. CodeQL flags that path as
+    # py/clear-text-logging-sensitive-data, and it is right to.
     digits = PHONE_PATTERN.search(pdf.text)
     if digits:
         found.append(
-            f"carries what looks like a phone number ({digits.group()!r}) -- "
-            "published PDFs must not; use `make -C cv private`"
+            f"carries a {len(digits.group())}-character run that looks "
+            "like a phone number -- published PDFs must not; "
+            "use `make -C cv private`"
         )
     telephone = sorted(u for u in pdf.uris if u.lower().startswith("tel:"))
     if telephone:
+        plural = "" if len(telephone) == 1 else "s"
         found.append(
-            f"links to {', '.join(telephone)} -- published PDFs must not; "
-            "use `make -C cv private`"
+            f"links to {len(telephone)} tel: URI{plural} -- published PDFs "
+            "must not; use `make -C cv private`"
         )
 
     return found
